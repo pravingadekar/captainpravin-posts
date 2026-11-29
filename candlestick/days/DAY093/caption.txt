@@ -1,0 +1,23 @@
+🔴 Gap Up के बाद price ऊपर अकेला फँस गया? ये "टापू" trend पलटने की चेतावनी हो सकता है!
+आइलैंड रिवर्सल (Island Reversal) — DAY 93 📓
+
+कुछ candles दोनों तरफ़ Gap से बाकी chart से कट जाती हैं — पानी के बीच टापू जैसी।
+पहले Gap Up, फिर कुछ दिन ऊपर अटका price, फिर अचानक Gap Down — ऊपर ख़रीदने वाले फँस जाते हैं।
+
+✅ कहाँ बनता है: लंबे Uptrend के top पर (Island Top) या Downtrend के bottom पर (Island Bottom)
+✅ Signal: Top पर Bearish, Bottom पर Bullish reversal
+✅ Rule: दोनों तरफ़ असली Gap — Gap Down candle का High, Island के Low से नीचे
+✅ Confirmation: अगली candle भी नीचे Close + Volume ↑ + Gap वापस न भरे
+✅ Stop Loss: Island के Low / Gap zone के ऊपर, buffer के साथ | R:R कम से कम 1:2
+
+⚠️ सिर्फ़ pattern देखकर trade मत करो — Confirmation + Risk Management ज़रूरी। कोई भी pattern 100% guarantee नहीं देता।
+
+📚 पूरी 5 pages की notebook swipe करके पढ़ो →
+❤️ Trading सीखने के लिए FOLLOW करो — @tradewithcaptainpravin
+🔔 Live Trading देखने के लिए YouTube Channel SUBSCRIBE करो
+
+Kal DAY 94 — बम्प एंड रन रिवर्सल (Bump and Run Reversal) ... Miss मत करना!
+
+📌 Save करो | 📤 Share करो | 💬 Comment में बताओ — क्या आपने कभी chart पर Island देखा है?
+
+(Educational purpose only, not financial advice)

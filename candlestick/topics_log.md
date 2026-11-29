@@ -94,3 +94,4 @@ DAY 1-40 follow the fixed pattern list in LESSON_PROMPT.md. For DAY 41+ never re
 - DAY 77 | youtube (reused Instagram reel) | सिमेट्रिकल ट्रायंगल (Symmetrical Triangle Pattern) | 2026-11-26
 - DAY 91 | instagram, facebook | डायमंड बॉटम (Diamond Bottom Pattern) | 2026-11-27
 - DAY 92 | instagram, facebook | इनवर्स कप एंड हैंडल (Inverse Cup and Handle) | 2026-11-28
+- DAY 93 | instagram, facebook | आइलैंड रिवर्सल (Island Reversal) | 2026-11-29
