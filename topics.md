@@ -31,5 +31,5 @@ Pick the first unchecked topic, then tick it with the post date. Add new topics 
 - [x] Margin call kya hai (2026-11-27)
 - [x] Correlation: EURUSD vs USDCHF (2026-11-28)
 - [x] Weekend gap risk (2026-11-29)
-- [ ] Trailing stop loss
+- [x] Trailing stop loss (2026-11-30)
 - [ ] Winning streak ke baad overconfidence
