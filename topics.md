@@ -32,4 +32,14 @@ Pick the first unchecked topic, then tick it with the post date. Add new topics 
 - [x] Correlation: EURUSD vs USDCHF (2026-11-28)
 - [x] Weekend gap risk (2026-11-29)
 - [x] Trailing stop loss (2026-11-30)
-- [ ] Winning streak ke baad overconfidence
+- [x] Winning streak ke baad overconfidence (2026-12-01)
+- [ ] Loss ke baad trading rukne ka rule (daily loss limit)
+- [ ] Break-even stop loss: kab aur kyun
+- [ ] Lot size calculator se risk check
+- [ ] FOMO trading se kaise bachein
+- [ ] Pre-trade checklist banao
+- [ ] Win rate vs expectancy
+- [ ] Swap aur overnight charges
+- [ ] Time stop: ट्रेड में कितनी देर रुकें
+- [ ] Journal review: haftawar samiksha
+- [ ] Scaling in vs averaging down ka risk
