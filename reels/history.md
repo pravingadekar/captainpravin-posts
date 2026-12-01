@@ -13,4 +13,4 @@
 16 Nov: quizzes #1-#5 got thumb.jpg covers; new Metricool ids in each posted.txt
 2026-11-21 | 30 din Trading Journal promo (free PDF, comment JOURNAL) | बार-बार लॉस? | 19:00 | IG+FB 435215152, YT 435215162 (v2)
 2026-11-28 | Gold 3 levels (real 27 Nov chart, hf_reel_gold.py) | सोना $900 गिरा! | 16:00 | YT+FB+IG 443972312
-2026-12-01 | AI se chart 2 minute (EDITORIAL re-edit of 30 Nov script; IG Trial Reel + FB only, no YT: same script) | 2 GHANTE vs 2 MINUTE | 19:00 | pending
+2026-12-01 | AI se chart 2 minute (EDITORIAL re-edit of 30 Nov script; IG Trial Reel + FB only, no YT: same script) | 2 GHANTE vs 2 MINUTE | 19:00 | IG trial + FB 449173459
