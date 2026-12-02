@@ -4,7 +4,7 @@ Pravin collects reference reels; this file stores what each one does so every ne
 Rule: **copy the editing pattern, never the content** (our own topic, script, chart data, words, brand). Add every new
 reference link here with its numbers, then update the "What wins" list.
 
-Last updated: 26 Nov 2026 (9 refs). Numbers = Instagram likes/comments on the day we looked (views are not public).
+Last updated: 2 Dec 2026 (10 refs). Numbers = Instagram likes/comments on the day we looked (views are not public).
 
 ## Refs, best first
 
@@ -31,6 +31,24 @@ Last updated: 26 Nov 2026 (9 refs). Numbers = Instagram likes/comments on the da
 8. **Comment-keyword CTA:** "कमेंट करो PDF → free Hindi guide" (ref 8) for comments; caption ends with "Save karo 📌".
 9. Captions: Hinglish/Hindi, big, 2–3 words, spoken word white, upcoming grey, keywords yellow/green.
 10. Always keep: our brand, disclaimer, AI label, no profit promise, no buy/sell signal.
+
+## Format: "Market Story" (ref 10, user asked 2 Dec 2026 to use this design + concept)
+Ref 10: kingcryptocalls [DgcWoWdz861](https://www.instagram.com/reel/DgcWoWdz861/) "The Big Bull 1992" (52 s, 32 likes in the first hour).
+Concept: one REAL market event told as a short documentary story, then the lesson for today's trader, then a comment question.
+Our version must use our own event, our own words and our own drawings: no photos of real people, no clips, no copied text.
+Tool: `tools/hf_reel_story.py` (first use: 2026-12-02 Swiss Franc Shock 2015).
+
+Look (copy this):
+- Light cream background (#f2efe9) with faint large curved arcs; NO dark bg, NO progress bar.
+- Top-left small black brand "CAPTAIN PRAVIN" with a short red underline; top-right red pill with the series name ("THE FRANC SHOCK · 2015").
+- Small black pill label above each scene (e.g. "15 JAN 2015 · EUR/CHF") + small grey subtitle.
+- Giant bold black numbers (price, %, year); key number/word in red. A red "-30%" / green "45x" badge on charts.
+- White rounded cards with soft shadow: area chart (green rise / red fall) with a value pill at the tip, crack lines on a crash.
+- Icon flow diagrams (bank, broker, trader icons joined by dotted lines), red rotated outline stamps ("FAKE", "BUST").
+- "Warning" scene: concentric red radar rings + yellow warning triangle + "AGLA PART · DHYAAN SE SUNIYE" style pill.
+- Mock news card (generic "MARKET NEWS", never a real paper's name), mock comment card with hearts at the end.
+- Captions: Roman Hinglish, UPPERCASE, very bold, black, 2-3 words at a time near the bottom, one keyword red.
+- Story beats: year/number hook (1-2 s) > what happened > "agla part" twist > crash chart > consequence stamp > today's lesson > comment question.
 
 ## Used so far
 - 2026-11-28 `reels/2026-11-28-fake-vs-real` "Fake या Real?" (`tools/hf_reel_vs.py`) — patterns 1, 2, 3 (50-SEC countdown, trapped icons, BIGGEST MISTAKE tag, TRAPPED stamp, FAKE vs REAL compare cards, SAVE + comment CTA).

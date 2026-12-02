@@ -1,0 +1,21 @@
+{
+ "title": "Swiss Franc Shock 2015 (Market Story)",
+ "series": "THE FRANC SHOCK · 2015",
+ "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.1, "temperature": 0.9},
+ "chapters": [
+  {"id": "s1", "text": "पंद्रह जनवरी, दो हज़ार पंद्रह। सिर्फ़ कुछ मिनटों में, एक करेंसी करीब तीस परसेंट हिल गई।",
+   "cap": "15 JANUARY *2015.* SIRF KUCH MINUTE MEIN EK CURRENCY *30%* HIL GAYI."},
+  {"id": "s2", "text": "दो हज़ार ग्यारह से स्विस नेशनल बैंक ने एक लिमिट रखी थी: एक यूरो, कम से कम एक पॉइंट दो शून्य फ्रैंक। सबको लगा, ये लेवल कभी नहीं टूटेगा।",
+   "cap": "2011 SE SWISS BANK NE LIMIT RAKHI: 1 EURO = KAM SE KAM *1.20* FRANC. SABKO LAGA YE LEVEL *KABHI NAHI* TOOTEGA."},
+  {"id": "s3", "text": "अगर आप ट्रेडिंग करते हो, तो अगला पार्ट ध्यान से सुनो।",
+   "cap": "AGAR AAP TRADING KARTE HO, AGLA PART *DHYAAN SE* SUNO."},
+  {"id": "s4", "text": "पंद्रह जनवरी की सुबह, बैंक ने अचानक ये लिमिट हटा दी। और यूरो फ्रैंक, मिनटों में एक पॉइंट दो शून्य से, करीब शून्य पॉइंट आठ पाँच तक गिर गया।",
+   "cap": "15 JAN KI SUBAH BANK NE LIMIT *HATA DI.* EUR/CHF MINUTON MEIN 1.20 SE *0.85* TAK GIR GAYA."},
+  {"id": "s5", "text": "कई ट्रेडर्स के स्टॉप लॉस उनकी कीमत पर लगे ही नहीं। कई अकाउंट माइनस में गए, और कुछ ब्रोकर्स तक बंद हो गए।",
+   "cap": "KAI TRADERS KA STOP LOSS UNKI PRICE PAR *LAGA HI NAHI.* ACCOUNT *MINUS* MEIN, KUCH BROKERS TAK BAND."},
+  {"id": "s6", "text": "सबक: कोई भी लेवल हमेशा के लिए नहीं होता। लीवरेज कम रखो, रिस्क एक परसेंट, और बड़ी न्यूज़ के टाइम सावधान रहो।",
+   "cap": "SABAK: KOI LEVEL *HAMESHA* NAHI HOTA. LEVERAGE KAM, RISK *1%,* BADI NEWS PAR *SAAVDHAN.*"},
+  {"id": "s7", "text": "क्या आपने कभी न्यूज़ पर ऐसा बड़ा गैप देखा है? कमेंट में बताओ। सेव करो, फ़ॉलो करो। ये सिर्फ़ एजुकेशनल कंटेंट है, फ़ाइनेंशियल सलाह नहीं।",
+   "cap": "KYA AAPNE KABHI NEWS PAR AISA *GAP* DEKHA HAI? COMMENT MEIN BATAO. *SAVE* KARO, FOLLOW KARO."}
+ ]
+}
