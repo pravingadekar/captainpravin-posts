@@ -23,3 +23,4 @@
 2026-12-02 | Swiss Franc Shock 2015 (NEW Market Story format, hf_reel_story.py, cover thumb_story.py) | 2015 / 1.20 > 0.85 -30% | YT 19:30, IG+FB 20:00 | YT 450888891, IG+FB 450888927
 2026-12-02 | RIP Warren Buffett: Ameer Kaise Bane? 99% daulat 50 ke baad (editorial, hf_reel_editorial_buffett.py, PD photo cover thumb_buffett.py; posted day after his death) | 11 SAAL / दौलत का 99% 50 के बाद! | YT 20:15, FB 20:30, IG TRIAL 20:30 | YT 451046856, FB 451086923, IG trial 451086961
 2 Dec: 3-9 Dec IG reels split from FB and changed to IG TRIAL_REEL (same 19:00 slot). New ids: 3 Dec FB 451088286 / IG trial 451088326; 4 Dec 451089172 / 451089203; 5 Dec 451089310 / 451089350; 7 Dec 451090428 / 451090471; 8 Dec 451090519 / 451090562; 9 Dec 451090606 / 451090641. Pravin shares each trial to the main feed after ~2 days.
+2 Dec: 6 Dec PDF IG reel also changed to TRIAL_REEL (Metricool 451092260, was 449492208).
