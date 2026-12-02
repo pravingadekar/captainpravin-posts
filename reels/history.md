@@ -20,3 +20,4 @@
 2026-12-07 | Support Resistance: Line Nahi, Zone (hf_reel_sr_zones.py, cover thumb_sr_zones.py) | लाइन या ज़ोन? / SL इसलिए हिट होता है? | YT 18:00, IG+FB 19:00 | YT 450850060, IG+FB 450850092
 2026-12-08 | FOMO: Candle Chhoot Gayi? (hf_reel_fomo.py, R:R boxes 1:0.5 vs 1:3, cover thumb_fomo.py) | कैंडल छूट गई? / पीछे मत भागो! | YT 18:00, IG+FB 19:00 | YT 450860846, IG+FB 450860882
 2026-12-09 | Quiz: Abhi BUY Karoge? Double bottom, answer WAIT (hf_reel_quiz_db.py, 3-2-1 countdown, cover thumb_quiz_db.py) | अभी BUY करोगे? | YT 18:00, IG+FB 19:00 | YT 450871708, IG+FB 450871749
+2026-12-02 | Swiss Franc Shock 2015 (NEW Market Story format, hf_reel_story.py, cover thumb_story.py) | 2015 / 1.20 > 0.85 -30% | YT 19:30, IG+FB 20:00 | YT 450888891, IG+FB 450888927

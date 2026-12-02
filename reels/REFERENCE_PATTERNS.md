@@ -51,6 +51,7 @@ Look (copy this):
 - Story beats: year/number hook (1-2 s) > what happened > "agla part" twist > crash chart > consequence stamp > today's lesson > comment question.
 
 ## Used so far
+- 2026-12-02 `reels/2026-12-02-franc-shock` "Swiss Franc Shock 2015" (`tools/hf_reel_story.py`) — Market Story format (ref 10).
 - 2026-11-28 `reels/2026-11-28-fake-vs-real` "Fake या Real?" (`tools/hf_reel_vs.py`) — patterns 1, 2, 3 (50-SEC countdown, trapped icons, BIGGEST MISTAKE tag, TRAPPED stamp, FAKE vs REAL compare cards, SAVE + comment CTA).
 - 2026-11-27 `reels/2026-11-27-sl-trap` "SL हर बार हिट?" — patterns 1, 4, 5, 8-style CTA (comment "SL").
 
