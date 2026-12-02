@@ -1,0 +1,42 @@
+=== YouTube Short (4 Dec) ===
+Title: Lot Size Kaise Nikale? 1% Risk Formula | Hindi #shorts
+
+Ek hi trade mein account ka 10% chala gaya? Galti chart ki nahi, lot size ki hai.
+
+• Step 1: har trade mein sirf 1% risk ($1,000 account = $10 risk)
+• Step 2: SL kitne pip door hai? Example: 20 pips (EURUSD mein 1 lot = $10 per pip)
+• Formula: Lot = Risk ÷ (SL pips × pip value) = 10 ÷ (20 × 10) = 0.05 lot
+• 0.5 lot par wahi SL = -$100 (10%), 0.05 lot par = -$10 (1%)
+(Pip value pair aur account currency ke hisaab se badalti hai; ye example USD account aur EURUSD ka hai.)
+
+Aap ek trade mein kitna % risk lete ho? Comment mein batao 👇
+
+Subscribe karo @tradewithcaptainpravin
+🔴 Hum roz raat 9 baje YouTube par LIVE aate hain, live mein hamare saath judo!
+
+AI generated video (AI voice, example numbers).
+Disclaimer: Sirf educational content, financial advice nahi. Forex/CFD trading mein bahut high risk hai, aapka paisa doob sakta hai.
+
+#lotsize #riskmanagement #shorts
+Tags (11): lot size kaise nikale, lot size calculation hindi, 1 percent risk rule, forex lot size hindi, risk management hindi, position sizing hindi, stop loss pips, pip value hindi, forex for beginners hindi, learn trading hindi, trade with captain pravin
+
+=== Instagram Reel + Facebook Reel (4 Dec) ===
+1 trade mein -10%? ❌ Galti chart ki nahi, LOT SIZE ki hai.
+
+Formula samjho:
+• Risk = account ka 1% ($1,000 = $10)
+• SL = 20 pips, EURUSD mein 1 lot = $10/pip
+• Lot = 10 ÷ (20 × 10) = 0.05 lot
+• 0.5 lot = -$100 (10%) vs 0.05 lot = -$10 (1%)
+(Sirf samajhne ke liye example, signal nahi. Pip value pair ke hisaab se badalti hai.)
+
+Aap ek trade mein kitna % risk lete ho? Comment karo 👇
+📌 Save karo, har trade se pehle kaam aayega.
+
+Follow + Subscribe karo @tradewithcaptainpravin
+🔴 Hum roz raat 9 baje YouTube par LIVE aate hain, live mein hamare saath judo!
+
+AI generated video (AI voice, example numbers).
+Disclaimer: Sirf educational content, financial advice nahi. Forex/CFD trading mein bahut high risk hai, aapka paisa doob sakta hai.
+
+#lotsize #riskmanagement #positionsizing #forextrading #forexindia #stoploss #tradinghindi #learntrading #tradingforbeginners #forexforbeginners #sharemarkethindi #tradewithcaptainpravin
