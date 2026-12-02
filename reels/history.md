@@ -16,3 +16,4 @@
 2026-12-01 | AI se chart 2 minute (EDITORIAL re-edit of 30 Nov script; IG Trial Reel + FB only, no YT: same script) | 2 GHANTE vs 2 MINUTE | 19:00 | IG trial + FB 449173459
 2026-12-03 | Ascending Triangle: Breakout ya Trap? (hf_reel_triangle.py, dark hook, cover thumb_triangle.py) | ब्रेकआउट पक्का? / तुरंत BUY मत करो! | YT 18:00, IG+FB 19:00 | YT 450543757, IG+FB 450543782
 2026-12-04 | Lot Size Kaise Nikale? 1% Rule (hf_reel_lotsize.py, calculator cards, cover thumb_lotsize.py) | 1 ट्रेड में -10%? / -10% उड़ गया? | YT 18:00, IG+FB 19:00 | YT 450755439, IG+FB 450755510
+2026-12-05 | Gold ke liye Best Indicator? RSI vs EMA (hf_reel_rsi_ema.py, clutter-to-clean chart, cover thumb_rsi_ema.py) | RSI या EMA? / BEST इंडिकेटर? | YT 18:00, IG+FB 19:00 | YT 450839620, IG+FB 450839659
