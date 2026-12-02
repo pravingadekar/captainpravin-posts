@@ -1,0 +1,18 @@
+{
+  "topic": "Warren Buffett ne wealth kaise banayi: patience, compounding, risk control (story + lesson)",
+  "facts": [
+    "Born 1930, Omaha. First stock at age 11 (1941): 3 shares Cities Service preferred at $38; fell to ~$27; sold at $40; it later went to ~$200.",
+    "Took control of Berkshire Hathaway in 1965. Berkshire market value per share: compounded ~19.9%/yr 1965-2024 vs S&P 500 ~10.4% (2024 shareholder letter); overall gain ~5,502,284% (= $1 to ~$55,000).",
+    "Widely reported (Morgan Housel, The Psychology of Money): about 99% of his net worth came after his 50th birthday.",
+    "His best-known rule, paraphrased in our own words: Rule 1 don't lose money, Rule 2 don't forget Rule 1."
+  ],
+  "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.12, "temperature": 0.8},
+  "chapters": [
+    {"id": "c1", "text": "ग्यारह साल की उम्र में पहला शेयर खरीदा। फिर भी उनकी निन्यानवे प्रतिशत दौलत, पचास की उम्र के बाद आई। कैसे?"},
+    {"id": "c2", "text": "वॉरेन बफे ने अड़तीस डॉलर पर तीन शेयर लिए। शेयर गिरा, वो डर गए, और चालीस पर बेच दिया। बाद में वही शेयर, करीब दो सौ डॉलर गया।"},
+    {"id": "c3", "text": "यहीं से सीखा, धैर्य। उन्नीस सौ पैंसठ से बर्कशायर में, लगभग साठ साल तक, हर साल औसतन बीस प्रतिशत। एक डॉलर बना, पचपन हज़ार डॉलर। यही है कंपाउंडिंग।"},
+    {"id": "c4", "text": "उनका पहला नियम, पैसा मत गंवाओ। दूसरा, पहला नियम कभी मत भूलो। और जो समझ ना आए, उसमें पैसा मत लगाओ।"},
+    {"id": "c5", "text": "ट्रेडर के लिए सबक, जल्दी अमीर बनने की दौड़ नहीं। छोटा रिस्क, स्टॉप लॉस, और धैर्य।"},
+    {"id": "c6", "text": "आप एक साल का सोचते हो, या दस साल का? कमेंट में बताओ। फ़ॉलो करो, ट्रेड विद कैप्टन प्रवीण।"}
+  ]
+}
