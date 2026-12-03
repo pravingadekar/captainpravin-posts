@@ -98,3 +98,4 @@ DAY 1-40 follow the fixed pattern list in LESSON_PROMPT.md. For DAY 41+ never re
 - DAY 94 | instagram, facebook | बम्प एंड रन रिवर्सल (Bump and Run Reversal) | 2026-11-30
 - DAY 95 | instagram, facebook | बम्प एंड रन बॉटम (Bump and Run Bottom) | 2026-12-01
 - DAY 96 | instagram, facebook | मेज़र्ड मूव पैटर्न (Measured Move Pattern) | 2026-12-02
+- DAY 97 | instagram, facebook | थ्री ड्राइव्स पैटर्न (Three Drives Pattern) | 2026-12-03
