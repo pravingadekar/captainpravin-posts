@@ -1,0 +1,21 @@
+{
+ "title": "Gold Trade Se Pehle 4 Check (setup explainer, ref kingcryptocalls Dgh4aUEzn-s format only; own script + charts)",
+ "series": "GOLD CHECKLIST · XAUUSD",
+ "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.25, "temperature": 0.9},
+ "chapters": [
+  {"id": "s1", "text": "गोल्ड में रोज़ स्टॉप लॉस हिट होता है? ट्रेड लेने से पहले, ये चार चेक कर लो।",
+   "cap": "GOLD MEIN ROZ *SL HIT?* TRADE SE PEHLE YE *4 CHECK* KARO."},
+  {"id": "s2", "text": "चेक एक, टाइम। लंदन और न्यूयॉर्क का ओवरलैप, शाम साढ़े छह से साढ़े नौ बजे। इस टाइम गोल्ड में अक्सर सबसे अच्छी मूवमेंट होती है।",
+   "cap": "CHECK 1: *TIME.* LONDON + NEW YORK OVERLAP, SHAAM *6:30 SE 9:30.* TAB GOLD MEIN ASLI MOVEMENT."},
+  {"id": "s3", "text": "चेक दो, ट्रेंड। प्राइस पचास ईएमए के ऊपर है, तो सिर्फ़ बाय देखो। नीचे है, तो सिर्फ़ सेल।",
+   "cap": "CHECK 2: *TREND.* PRICE 50 EMA KE UPAR = SIRF *BUY.* NEECHE = SIRF *SELL.*"},
+  {"id": "s4", "text": "चेक तीन, एंट्री। प्राइस बीस ईएमए तक वापस आए, और हरी कन्फर्मेशन कैंडल बने, तभी एंट्री लो।",
+   "cap": "CHECK 3: *ENTRY.* PRICE 20 EMA TAK WAPAS AAYE, PHIR *HARI CANDLE,* TABHI ENTRY."},
+  {"id": "s5", "text": "चेक चार, रिस्क। स्टॉप लॉस पुलबैक लो के नीचे, टारगेट दो गुना, और रिस्क सिर्फ़ एक परसेंट।",
+   "cap": "CHECK 4: *RISK.* SL PULLBACK LOW KE NEECHE, TARGET *DO GUNA,* RISK SIRF *1%.*"},
+  {"id": "s6", "text": "और दो नियम। बड़ी न्यूज़ वाले दिन, जैसे सी पी आई या एन एफ पी, ट्रेड मत लो। और दिन में दो स्टॉप लॉस लगे, तो उस दिन बस।",
+   "cap": "BADI NEWS (CPI, NFP) = *NO TRADE.* DIN MEIN *2 SL* LAGE, TO AAJ *BAS.*"},
+  {"id": "s7", "text": "आप गोल्ड किस टाइम ट्रेड करते हो? कमेंट में बताओ। पहले डेमो पर प्रैक्टिस करो। सेव करो, फ़ॉलो करो।",
+   "cap": "AAP GOLD KIS TIME TRADE KARTE HO? *COMMENT* KARO. PEHLE *DEMO* PAR. SAVE + FOLLOW."}
+ ]
+}
