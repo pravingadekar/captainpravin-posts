@@ -1,0 +1,22 @@
+{
+ "title": "Bitcoin ~60% neeche: sasta ya trap? 3 baatein (format idea ref kingcryptocalls Df-GtvePpnV; own script, own math angle, own visuals)",
+ "series": "MARKET SABAK · BTC",
+ "facts": "4 Dec 2026: BTC ~$51K (Fortune 6am snapshot $51,156; low $50,923). ATH ~$126,080, Oct 2025. Drawdown ~59%.",
+ "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.25, "temperature": 0.9},
+ "chapters": [
+  {"id": "s1", "text": "बिटकॉइन अपने हाई से लगभग साठ परसेंट गिर चुका है। अब सस्ता है, या और गिरेगा? पहले ये तीन बातें समझो।",
+   "cap": "BITCOIN HIGH SE *~60% NEECHE.* SASTA HAI YA *AUR GIREGA?* PEHLE YE *3 BAATEIN.*"},
+  {"id": "s2", "text": "अक्टूबर दो हज़ार पच्चीस में हाई था, करीब एक लाख छब्बीस हज़ार डॉलर। और आज, चार दिसंबर को, करीब इक्यावन हज़ार डॉलर।",
+   "cap": "HIGH: *$126K* (OCT 2025). AAJ 4 DEC: *~$51K.*"},
+  {"id": "s3", "text": "बात एक, गिरावट का गणित। दस परसेंट गिरे तो ग्यारह परसेंट चाहिए। पर साठ परसेंट गिरे, तो वापस आने के लिए डेढ़ सौ परसेंट ऊपर जाना पड़ता है।",
+   "cap": "BAAT 1: *GANIT.* 10% GIRA = 11% CHAHIYE. *60% GIRA = 150%* CHAHIYE."},
+  {"id": "s4", "text": "बात दो, बॉटम कोई नहीं जानता। जो प्राइस सस्ता दिखता है, वो और भी सस्ता हो सकता है। कोई भी पक्की तारीख़ नहीं बता सकता।",
+   "cap": "BAAT 2: *BOTTOM* KOI NAHI JAANTA. SASTA BHI *AUR SASTA* HO SAKTA HAI."},
+  {"id": "s5", "text": "बात तीन, डी सी ए का मतलब। एक साथ सारा पैसा नहीं, हर महीने एक फिक्स्ड रकम। इससे टाइमिंग का दबाव कम होता है, पर रिस्क ख़त्म नहीं होता।",
+   "cap": "BAAT 3: *DCA* = HAR MAHINE *FIXED AMOUNT.* TIMING KA DABAV KAM, *RISK KHATAM NAHI.*"},
+  {"id": "s6", "text": "और सबसे ज़रूरी, लोन या इमरजेंसी फ़ंड का पैसा कभी नहीं। क्रिप्टो बहुत रिस्की है।",
+   "cap": "LOAN / EMERGENCY FUND KA PAISA *KABHI NAHI.* CRYPTO *BAHUT RISKY.*"},
+  {"id": "s7", "text": "बड़ी गिरावट में आप क्या करते हो? कमेंट में बताओ। ये सलाह नहीं, सिर्फ़ सीख है। सेव करो, फ़ॉलो करो।",
+   "cap": "GIRAWAT MEIN AAP KYA KARTE HO? *COMMENT* KARO. SIRF SEEKH, *SALAH NAHI.* SAVE + FOLLOW."}
+ ]
+}

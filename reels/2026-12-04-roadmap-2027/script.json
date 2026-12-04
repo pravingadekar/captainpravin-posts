@@ -1,0 +1,21 @@
+{
+ "title": "2027 Trading Roadmap: 5 steps (format idea ref dilsetrader.in DgbtMZNSZJL; own forex script, own numbers, own visuals)",
+ "series": "2027 ROADMAP · FOREX",
+ "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.25, "temperature": 0.9},
+ "chapters": [
+  {"id": "s1", "text": "दो हज़ार सत्ताईस में ट्रेडिंग सीरियसली करनी है? तो ये पांच स्टेप का रोडमैप अभी सेव कर लो।",
+   "cap": "2027 MEIN TRADING *SERIOUSLY?* YE *5 STEP ROADMAP* SAVE KARO."},
+  {"id": "s2", "text": "स्टेप एक, जनवरी से मार्च। सिर्फ़ सीखो और डेमो पर ट्रेड करो। कम से कम सौ डेमो ट्रेड, और हर ट्रेड जर्नल में लिखो।",
+   "cap": "STEP 1 · JAN-MAR: SIRF *DEMO.* *100 TRADES,* HAR TRADE *JOURNAL* MEIN."},
+  {"id": "s3", "text": "स्टेप दो, कैपिटल। सिर्फ़ वो पैसा लगाओ जो खो सको। मान लो एक हज़ार डॉलर। लोन का पैसा कभी नहीं।",
+   "cap": "STEP 2 · CAPITAL: SIRF WO PAISA JO *KHO SAKO.* MAAN LO *$1,000.* LOAN *KABHI NAHI.*"},
+  {"id": "s4", "text": "स्टेप तीन, रिस्क। हर ट्रेड पर सिर्फ़ एक परसेंट, यानी दस डॉलर। यही आपका वन आर है।",
+   "cap": "STEP 3 · RISK: HAR TRADE *1% = $10.* YAHI AAPKA *1R.*"},
+  {"id": "s5", "text": "स्टेप चार, रिस्क रिवॉर्ड का गणित। सौ ट्रेड, चालीस जीते। एक अनुपात एक पर, माइनस बीस आर। पर एक अनुपात दो पर, प्लस बीस आर।",
+   "cap": "STEP 4 · 100 TRADES, 40 JEETE. *1:1 = -20R.* *1:2 = +20R.*"},
+  {"id": "s6", "text": "स्टेप पांच, लिमिट। दिन में दो स्टॉप लॉस लगे, तो बस। और हर महीने अपना जर्नल रिव्यू करो।",
+   "cap": "STEP 5 · DIN MEIN *2 SL = BAS.* HAR MAHINE *JOURNAL REVIEW.*"},
+  {"id": "s7", "text": "ये सिर्फ़ उदाहरण है, कोई गारंटी नहीं। आपका दो हज़ार सत्ताईस का गोल क्या है? कमेंट करो। सेव करो, फ़ॉलो करो।",
+   "cap": "SIRF EXAMPLE, *GUARANTEE NAHI.* AAPKA 2027 GOAL? *COMMENT* KARO. SAVE + FOLLOW."}
+ ]
+}
