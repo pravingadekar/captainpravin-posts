@@ -3,3 +3,4 @@ YT short 2026-12-05 16:00 IST: Metricool 454284786
 IG TRIAL_REEL 2026-12-05 20:00 IST: Metricool 454284942 (Pravin shares to feed after ~2 days)
 Times = Metricool best-time peaks for Sat 5 Dec (FB 10, YT 16, IG 19 taken by RSI trial so 20).
 Cover: thumb.jpg. Format: setup explainer, ref kingcryptocalls Dgh4aUEzn-s (format only).
+UPDATED 4 Dec: new upbeat music (tools/upbeat_music.py). New Metricool ids: FB 454291260, YT 454291229, IG TRIAL 454291292 (same times).
