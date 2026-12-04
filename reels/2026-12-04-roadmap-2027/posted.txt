@@ -1,0 +1,4 @@
+Metricool brand 7732528 (Asia/Calcutta), media from commit c87bf86:
+- FB REEL      2026-12-05 12:00  id 454353985
+- IG TRIAL_REEL 2026-12-05 16:00 id 454354015  (Pravin shares to feed after ~2 days)
+- YT short     2026-12-07 16:00  id 454354052  (5-6 Dec YT full at 2/day)

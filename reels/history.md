@@ -25,3 +25,7 @@
 2 Dec: 3-9 Dec IG reels split from FB and changed to IG TRIAL_REEL (same 19:00 slot). New ids: 3 Dec FB 451088286 / IG trial 451088326; 4 Dec 451089172 / 451089203; 5 Dec 451089310 / 451089350; 7 Dec 451090428 / 451090471; 8 Dec 451090519 / 451090562; 9 Dec 451090606 / 451090641. Pravin shares each trial to the main feed after ~2 days.
 2 Dec: 6 Dec PDF IG reel also changed to TRIAL_REEL (Metricool 451092260, was 449492208).
 2026-12-05 | Gold Trade Se Pehle 4 Check (hf_reel_gold_check.py, cover thumb_gold_check.py; format ref kingcryptocalls Dgh4aUEzn-s) | रोज़ SL हिट? / 4 CHECK | FB 10:00, YT 16:00, IG TRIAL 20:00 | FB 454291260, YT 454291229, IG trial 454291292 (upbeat music v2)
+
+## 2026-12-04: Bitcoin girawat (3 baatein) + 2027 Trading Roadmap (5 steps)
+- Format ideas from kingcryptocalls Df-GtvePpnV and dilsetrader.in DgbtMZNSZJL; own scripts, recovery-math / R-math angles, cream Market Story visuals, ratan voice, upbeat music.
+- Scheduled: FB 5 Dec 11:00 + 12:00, IG trial 5 Dec 12:00 + 16:00, YT 6 Dec 17:00 (BTC) and 7 Dec 16:00 (Roadmap).
