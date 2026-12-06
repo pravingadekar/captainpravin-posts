@@ -1,0 +1,885 @@
+{
+ "title": "Forex Kya Hai? | Forex Masterclass Lesson 1",
+ "lesson": "LESSON 1",
+ "music": {
+  "style": "corporate",
+  "key": 7,
+  "seed": 101
+ },
+ "parts": [
+  {
+   "name": "01",
+   "title": "Intro: duniya ka sabse bada bazaar",
+   "scenes": [
+    {
+     "id": "a1",
+     "kind": "money",
+     "banner": "DUNIYA KA SABSE BADA BAZAAR",
+     "say": "क्या आप जानते हो, दुनिया में एक ऐसा बाज़ार है जहाँ हर दिन लगभग नौ दशमलव छह ट्रिलियन डॉलर का लेन-देन होता है?",
+     "cap": "Kya aap *jaante* ho, duniya mein ek aisa bazaar hai jahan har din lagbhag *$9.6 trillion* ka len-den hota hai?",
+     "v": {
+      "pre": "$",
+      "num": 9.6,
+      "dec": 1,
+      "suf": " TRILLION",
+      "pill": "HAR DIN · BIS SURVEY 2025"
+     }
+    },
+    {
+     "id": "a2",
+     "kind": "statement",
+     "bg": "green",
+     "banner": "SOCHO ZARA",
+     "say": "ये रकम इतनी बड़ी है कि दुनिया के सारे स्टॉक मार्केट मिलकर भी रोज़ इतना ट्रेड नहीं करते।",
+     "cap": "Ye rakam itni badi hai ki duniya ke saare *stock market* milkar bhi roz itna trade nahi karte.",
+     "v": {
+      "lines": [
+       "FOREX VOLUME",
+       "> SAARE STOCK MARKETS"
+      ],
+      "hl": 1
+     }
+    },
+    {
+     "id": "a3",
+     "kind": "title",
+     "banner": "",
+     "say": "इस बाज़ार का नाम है फ़ॉरेक्स। और आज के लेसन में हम इसे बिल्कुल ज़ीरो से समझेंगे।",
+     "cap": "Is bazaar ka naam hai *Forex*. Aur aaj ke lesson mein hum ise bilkul *zero* se samjhenge.",
+     "v": {
+      "big": "FOREX",
+      "sub": "LESSON 1 · ZERO SE SAMJHO",
+      "q": true
+     }
+    },
+    {
+     "id": "a4",
+     "kind": "notebook",
+     "banner": "AAJ KA LESSON",
+     "say": "आज हम सीखेंगे: फ़ॉरेक्स क्या है, इसे कौन चलाता है, ये कब खुलता है, करेंसी पेयर क्या होता है, और भारत में इसके नियम क्या हैं।",
+     "cap": "Aaj hum seekhenge: Forex kya hai, ise *kaun* chalata hai, ye *kab* khulta hai, *currency pair* kya hota hai, aur *India* mein iske niyam kya hain.",
+     "v": {
+      "sheet": "AAJ KYA SEEKHENGE",
+      "rows": [
+       "Forex kya hai?",
+       "Ise kaun chalata hai?",
+       "Market kab khulta hai?",
+       "Currency pair kya hai?",
+       "India mein Forex ke niyam"
+      ],
+      "stamp": "LESSON 1"
+     }
+    },
+    {
+     "id": "a5",
+     "kind": "warning",
+     "banner": "ZAROORI BAAT",
+     "say": "एक ज़रूरी बात: ये वीडियो सिर्फ़ सीखने के लिए है। ये कोई फ़ाइनेंशियल सलाह या ट्रेडिंग टिप नहीं है।",
+     "cap": "Ek zaroori baat: ye video sirf *seekhne* ke liye hai. Ye koi financial advice ya *trading tip* nahi hai.",
+     "v": {
+      "head": "SIRF EDUCATION",
+      "cards": [
+       "NO TIPS",
+       "NO BUY/SELL SIGNALS"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "02",
+   "title": "Part 1: Forex kya hai?",
+   "scenes": [
+    {
+     "id": "b1",
+     "kind": "title",
+     "banner": "",
+     "say": "चलिए शुरू करते हैं पहले सवाल से: फ़ॉरेक्स आख़िर है क्या?",
+     "cap": "Chaliye shuru karte hain pehle sawaal se: *Forex* aakhir hai kya?",
+     "v": {
+      "big": "PART 1",
+      "sub": "FOREX KYA HAI?",
+      "q": true
+     }
+    },
+    {
+     "id": "b2",
+     "kind": "statement",
+     "banner": "MATLAB",
+     "say": "फ़ॉरेक्स का पूरा नाम है फ़ॉरेन एक्सचेंज, यानी एक देश की करेंसी को दूसरे देश की करेंसी में बदलना।",
+     "cap": "Forex ka poora naam hai *Foreign Exchange*, yaani ek desh ki currency ko doosre desh ki currency mein *badalna*.",
+     "v": {
+      "lines": [
+       "FOR + EX",
+       "FOREIGN EXCHANGE"
+      ],
+      "hl": 1
+     }
+    },
+    {
+     "id": "b3",
+     "kind": "phone",
+     "banner": "EK EXAMPLE",
+     "say": "मान लो आप अमेरिका घूमने जा रहे हो। वहाँ रुपया नहीं चलता, तो आप रुपये देकर डॉलर लेते हो।",
+     "cap": "Maan lo aap *America* ghoomne ja rahe ho. Wahan rupaya nahi chalta, to aap *rupee* dekar *dollar* lete ho."
+    },
+    {
+     "id": "b4",
+     "kind": "statement",
+     "bg": "navy",
+     "banner": "BAS ITNA SA FARK",
+     "say": "बस, यही करेंसी एक्सचेंज है। फ़र्क़ सिर्फ़ इतना है कि फ़ॉरेक्स मार्केट में ये काम हर सेकंड, हज़ारों बार, पूरी दुनिया में होता है।",
+     "cap": "Bas, yahi *currency exchange* hai. Fark sirf itna hai ki Forex market mein ye kaam har second, *hazaaron* baar, poori duniya mein hota hai.",
+     "v": {
+      "lines": [
+       "HAR SECOND",
+       "HAZAARON TRADES",
+       "POORI DUNIYA"
+      ],
+      "hl": 1
+     }
+    },
+    {
+     "id": "b5",
+     "kind": "points",
+     "bg": "green",
+     "banner": "LOG CURRENCY KYUN BADALTE HAIN?",
+     "say": "लोग करेंसी क्यों बदलते हैं? घूमने के लिए, विदेश से सामान ख़रीदने के लिए, बाहर पढ़ाई के लिए, और कुछ लोग कीमत के उतार-चढ़ाव से कमाने की कोशिश के लिए।",
+     "cap": "Log currency kyun badalte hain? *Ghoomne* ke liye, videsh se *saamaan* khareedne ke liye, bahar *padhai* ke liye, aur kuch log keemat ke utaar-chadhaav se *kamaane* ki koshish ke liye.",
+     "v": {
+      "items": [
+       "TRAVEL",
+       "IMPORT / EXPORT",
+       "VIDESH MEIN PADHAI",
+       "TRADING"
+      ]
+     }
+    },
+    {
+     "id": "b6",
+     "kind": "statement",
+     "banner": "FOREX TRADER",
+     "say": "और यही आख़िरी वाले लोग होते हैं, जिन्हें हम फ़ॉरेक्स ट्रेडर कहते हैं।",
+     "cap": "Aur yahi aakhri wale log hote hain, jinhe hum *Forex trader* kehte hain.",
+     "v": {
+      "lines": [
+       "FOREX TRADER",
+       "KEEMAT KE UTAAR-CHADHAAV PAR TRADE"
+      ],
+      "hl": 0
+     }
+    },
+    {
+     "id": "b7",
+     "kind": "chart",
+     "banner": "KEEMAT HAR PAL BADALTI HAI",
+     "say": "क्योंकि करेंसी की कीमत हर पल बदलती रहती है। आज एक डॉलर जितने रुपये का है, कल उससे थोड़ा ज़्यादा या कम हो सकता है।",
+     "cap": "Kyunki currency ki *keemat* har pal badalti rehti hai. Aaj ek dollar jitne rupaye ka hai, kal usse thoda *zyada* ya *kam* ho sakta hai.",
+     "v": {
+      "pair": "USD/INR",
+      "start": 85.2,
+      "step": 0.09,
+      "dec": 2,
+      "title": "KYA HOTA HAI?",
+      "rows": [
+       "Keemat har pal badalti hai",
+       "Demand zyada = price upar",
+       "Supply zyada = price neeche"
+      ],
+      "note": "ILLUSTRATIVE CHART"
+     }
+    },
+    {
+     "id": "b8",
+     "kind": "statement",
+     "bg": "navy",
+     "banner": "THODA ITIHAAS",
+     "say": "पर करेंसी की कीमत हमेशा ऐसे नहीं बदलती थी। उन्नीस सौ इकहत्तर तक ज़्यादातर बड़ी करेंसी की कीमत डॉलर से, और डॉलर सोने से बंधा हुआ था।",
+     "cap": "Par currency ki keemat hamesha aise nahi badalti thi. *1971* tak zyaadatar badi currency ki keemat *dollar* se, aur dollar *sone* se bandha hua tha.",
+     "v": {
+      "lines": [
+       "1971 SE PEHLE",
+       "CURRENCY > DOLLAR > GOLD"
+      ],
+      "hl": 1
+     }
+    },
+    {
+     "id": "b9",
+     "kind": "timeline",
+     "banner": "AISE BANA AAJ KA FOREX",
+     "say": "उन्नीस सौ इकहत्तर में अमेरिका ने डॉलर को सोने से अलग कर दिया, और धीरे-धीरे करेंसी की कीमत बाज़ार की माँग और सप्लाई से तय होने लगी। यहीं से आज के फ़ॉरेक्स मार्केट की शुरुआत हुई।",
+     "cap": "1971 mein America ne dollar ko *sone se alag* kar diya, aur dheere-dheere currency ki keemat bazaar ki *demand* aur *supply* se tay hone lagi. Yahin se aaj ke *Forex market* ki shuruaat hui.",
+     "v": {
+      "items": [
+       [
+        "1944",
+        "Bretton Woods: dollar-gold system"
+       ],
+       [
+        "1971",
+        "Dollar sone se alag"
+       ],
+       [
+        "1973+",
+        "Floating exchange rates"
+       ],
+       [
+        "AAJ",
+        "$9.6 trillion roz"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "03",
+   "title": "Part 2: Forex kaun chalata hai?",
+   "scenes": [
+    {
+     "id": "c1",
+     "kind": "title",
+     "banner": "",
+     "say": "अब दूसरा सवाल: इतना बड़ा बाज़ार चलाता कौन है?",
+     "cap": "Ab doosra sawaal: itna bada bazaar *chalata kaun* hai?",
+     "v": {
+      "big": "PART 2",
+      "sub": "FOREX KAUN CHALATA HAI?",
+      "q": true
+     }
+    },
+    {
+     "id": "c2",
+     "kind": "player",
+     "banner": "KHILADI NO. 1",
+     "say": "पहले हैं सेंट्रल बैंक, जैसे भारत में आरबीआई और अमेरिका में फ़ेडरल रिज़र्व। ये ब्याज दर तय करते हैं, और इनके एक फ़ैसले से पूरी करेंसी हिल सकती है।",
+     "cap": "Pehle hain *Central Bank*, jaise India mein *RBI* aur America mein *Federal Reserve*. Ye byaaj dar tay karte hain, aur inke ek faisle se poori currency *hil* sakti hai.",
+     "v": {
+      "n": 1,
+      "name": "CENTRAL BANKS",
+      "ex": [
+       "RBI (INDIA)",
+       "FED (USA)",
+       "ECB (EUROPE)"
+      ],
+      "note": "Interest rate tay karte hain"
+     }
+    },
+    {
+     "id": "c3",
+     "kind": "player",
+     "bg": "navy",
+     "banner": "KHILADI NO. 2",
+     "say": "दूसरे हैं बड़े बैंक। दुनिया के बड़े बैंक आपस में रोज़ अरबों डॉलर का लेन-देन करते हैं, और यही इंटरबैंक मार्केट फ़ॉरेक्स की रीढ़ है।",
+     "cap": "Doosre hain *bade bank*. Duniya ke bade bank aapas mein roz *arabon dollar* ka len-den karte hain, aur yahi *interbank market* Forex ki reedh hai.",
+     "v": {
+      "n": 2,
+      "name": "BIG BANKS",
+      "ex": [
+       "INTERBANK MARKET",
+       "SABSE ZYADA VOLUME"
+      ],
+      "note": "Forex ki reedh ki haddi"
+     }
+    },
+    {
+     "id": "c4",
+     "kind": "player",
+     "bg": "green",
+     "banner": "KHILADI NO. 3",
+     "say": "तीसरे हैं कंपनियाँ। जैसे कोई भारतीय कंपनी अमेरिका से मशीन ख़रीदे, तो उसे पेमेंट डॉलर में करना पड़ेगा।",
+     "cap": "Teesre hain *companies*. Jaise koi Indian company America se *machine* khareede, to use payment *dollar* mein karna padega.",
+     "v": {
+      "n": 3,
+      "name": "COMPANIES",
+      "ex": [
+       "IMPORT",
+       "EXPORT",
+       "FOREIGN PAYMENTS"
+      ],
+      "note": "Business ke liye currency chahiye"
+     }
+    },
+    {
+     "id": "c5",
+     "kind": "player",
+     "banner": "KHILADI NO. 4",
+     "say": "चौथे हैं बड़े फ़ंड और इन्वेस्टर्स, जो दुनिया भर के बाज़ारों में पैसा लगाते हैं।",
+     "cap": "Chauthe hain bade *funds* aur *investors*, jo duniya bhar ke bazaaron mein paisa lagate hain.",
+     "v": {
+      "n": 4,
+      "name": "FUNDS & INVESTORS",
+      "ex": [
+       "HEDGE FUNDS",
+       "PENSION FUNDS"
+      ],
+      "note": "Duniya bhar mein invest karte hain"
+     }
+    },
+    {
+     "id": "c6",
+     "kind": "player",
+     "bg": "navy",
+     "banner": "KHILADI NO. 5",
+     "say": "और पाँचवें हैं हम और आप जैसे रिटेल ट्रेडर, जो ब्रोकर के ज़रिए छोटी रकम से ट्रेड करते हैं।",
+     "cap": "Aur paanchve hain hum aur aap jaise *retail trader*, jo *broker* ke zariye chhoti rakam se trade karte hain.",
+     "v": {
+      "n": 5,
+      "name": "RETAIL TRADERS",
+      "ex": [
+       "AAP AUR HUM",
+       "BROKER KE THROUGH"
+      ],
+      "note": "Sabse chhota hissa"
+     }
+    },
+    {
+     "id": "c7",
+     "kind": "flow",
+     "banner": "LIQUIDITY KAHAN SE AATI HAI?",
+     "say": "यानी ख़रीदने और बेचने वालों की भीड़ ऊपर से नीचे ऐसे आती है: बड़े बैंक, फिर ब्रोकर, और आख़िर में हम।",
+     "cap": "Yaani khareedne aur bechne walon ki bheed upar se neeche aise aati hai: *bade bank*, phir *broker*, aur aakhir mein *hum*.",
+     "v": {
+      "steps": [
+       "BIG BANKS",
+       "BROKER",
+       "RETAIL TRADER"
+      ]
+     }
+    },
+    {
+     "id": "c8",
+     "kind": "statement",
+     "bg": "green",
+     "banner": "YAAD RAKHO",
+     "say": "इसलिए याद रखो: रिटेल ट्रेडर इस समंदर में सबसे छोटी मछली है। बाज़ार को हम नहीं, बड़े खिलाड़ी हिलाते हैं।",
+     "cap": "Isliye yaad rakho: *retail trader* is samandar mein sabse chhoti machhli hai. Bazaar ko hum nahi, *bade khiladi* hilaate hain.",
+     "v": {
+      "lines": [
+       "RETAIL = CHHOTI MACHHLI",
+       "BAZAAR BADE KHILADI HILAATE HAIN"
+      ],
+      "hl": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "04",
+   "title": "Part 3: Forex kahan aur kab chalta hai?",
+   "scenes": [
+    {
+     "id": "d1",
+     "kind": "title",
+     "banner": "",
+     "say": "अब तीसरा सवाल: ये बाज़ार है कहाँ, और खुलता कब है?",
+     "cap": "Ab teesra sawaal: ye bazaar hai *kahan*, aur khulta *kab* hai?",
+     "v": {
+      "big": "PART 3",
+      "sub": "KAHAN AUR KAB?",
+      "q": true
+     }
+    },
+    {
+     "id": "d2",
+     "kind": "network",
+     "banner": "KOI EK BUILDING NAHI",
+     "say": "स्टॉक मार्केट की तरह फ़ॉरेक्स का कोई एक एक्सचेंज या बिल्डिंग नहीं है। ये दुनिया भर के बैंकों और ब्रोकर्स का एक बड़ा नेटवर्क है, जिसे ओटीसी मार्केट कहते हैं।",
+     "cap": "Stock market ki tarah Forex ka koi ek *exchange* ya building nahi hai. Ye duniya bhar ke banks aur brokers ka ek bada *network* hai, jise *OTC market* kehte hain.",
+     "v": {
+      "center": "OTC",
+      "nodes": [
+       "LONDON",
+       "NEW YORK",
+       "SINGAPORE",
+       "HONG KONG",
+       "TOKYO",
+       "SYDNEY"
+      ]
+     }
+    },
+    {
+     "id": "d3",
+     "kind": "money",
+     "banner": "KAB KHULTA HAI?",
+     "say": "इसीलिए ये हफ़्ते में पाँच दिन, चौबीस घंटे चलता है, भारतीय समय से सोमवार सुबह से शनिवार सुबह तक।",
+     "cap": "Isiliye ye hafte mein *5 din*, *24 ghante* chalta hai, Indian time se Monday subah se Saturday subah tak.",
+     "v": {
+      "pre": "",
+      "num": 24,
+      "dec": 0,
+      "suf": " GHANTE",
+      "pill": "HAFTE MEIN 5 DIN",
+      "cash": false
+     }
+    },
+    {
+     "id": "d4",
+     "kind": "sessions",
+     "banner": "4 TRADING SESSIONS (IST)",
+     "say": "ये चार सेशन में बँटा है: सिडनी, टोक्यो, लंदन और न्यूयॉर्क। जैसे-जैसे सूरज घूमता है, एक शहर का बाज़ार बंद होता है और दूसरे का खुलता है।",
+     "cap": "Ye chaar *session* mein bata hai: *Sydney*, *Tokyo*, *London* aur *New York*. Jaise-jaise suraj ghoomta hai, ek shehar ka bazaar band hota hai aur doosre ka khulta hai.",
+     "v": {
+      "rows": [
+       [
+        "SYDNEY",
+        3.5,
+        12.5
+       ],
+       [
+        "TOKYO",
+        5.5,
+        14.5
+       ],
+       [
+        "LONDON",
+        13.5,
+        22.5
+       ],
+       [
+        "NEW YORK",
+        18.5,
+        27.5
+       ]
+      ]
+     }
+    },
+    {
+     "id": "d5",
+     "kind": "sessions",
+     "banner": "SABSE ZYADA HALCHAL",
+     "say": "भारतीय समय में शाम लगभग साढ़े छह से रात साढ़े दस बजे तक लंदन और न्यूयॉर्क दोनों खुले होते हैं। इसी समय बाज़ार में सबसे ज़्यादा हलचल होती है।",
+     "cap": "Indian time mein shaam lagbhag *6:30* se raat *10:30* tak London aur New York dono khule hote hain. Isi samay bazaar mein sabse zyada *halchal* hoti hai.",
+     "v": {
+      "rows": [
+       [
+        "SYDNEY",
+        3.5,
+        12.5
+       ],
+       [
+        "TOKYO",
+        5.5,
+        14.5
+       ],
+       [
+        "LONDON",
+        13.5,
+        22.5
+       ],
+       [
+        "NEW YORK",
+        18.5,
+        27.5
+       ]
+      ],
+      "hl": [
+       18.5,
+       22.5,
+       "LONDON + NEW YORK"
+      ],
+      "fast": true
+     }
+    },
+    {
+     "id": "d6",
+     "kind": "statement",
+     "banner": "DHYAN RAHE",
+     "say": "ध्यान रहे, ये टाइमिंग डेलाइट सेविंग की वजह से साल में एक घंटा आगे-पीछे हो सकती है।",
+     "cap": "Dhyan rahe, ye timing *daylight saving* ki wajah se saal mein *ek ghanta* aage-peeche ho sakti hai.",
+     "v": {
+      "lines": [
+       "TIMING: 1 GHANTA AAGE-PEECHE",
+       "DAYLIGHT SAVING"
+      ],
+      "hl": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "05",
+   "title": "Part 4: Currency pair kya hai?",
+   "scenes": [
+    {
+     "id": "e1",
+     "kind": "title",
+     "banner": "",
+     "say": "अब सबसे ज़रूरी बात: फ़ॉरेक्स में आप कोई एक करेंसी अकेले नहीं ख़रीदते।",
+     "cap": "Ab sabse zaroori baat: Forex mein aap koi ek currency *akele* nahi khareedte.",
+     "v": {
+      "big": "PART 4",
+      "sub": "CURRENCY PAIR",
+      "q": false
+     }
+    },
+    {
+     "id": "e2",
+     "kind": "pair",
+     "banner": "HAMESHA JODI MEIN",
+     "say": "यहाँ करेंसी हमेशा जोड़ी में ट्रेड होती है, जैसे यूरो और डॉलर की जोड़ी, जिसे लिखते हैं ई यू आर स्लैश यू एस डी। पहली करेंसी को बेस करेंसी कहते हैं, और दूसरी को कोट करेंसी।",
+     "cap": "Yahan currency hamesha *jodi* mein trade hoti hai, jaise Euro aur Dollar ki jodi, jise likhte hain *EUR/USD*. Pehli currency ko *base currency* kehte hain, aur doosri ko *quote currency*.",
+     "v": {
+      "base": "EUR",
+      "quote": "USD"
+     }
+    },
+    {
+     "id": "e3",
+     "kind": "statement",
+     "bg": "green",
+     "banner": "PRICE KA MATLAB",
+     "say": "अगर इसकी कीमत एक दशमलव शून्य आठ पाँच शून्य है, तो इसका मतलब है: एक यूरो बराबर एक दशमलव शून्य आठ पाँच डॉलर।",
+     "cap": "Agar iski keemat *1.0850* hai, to iska matlab hai: *1 Euro* barabar 1.0850 dollar.",
+     "v": {
+      "lines": [
+       "EUR/USD = 1.0850",
+       "1 EURO = 1.0850 DOLLAR"
+      ],
+      "hl": 1
+     }
+    },
+    {
+     "id": "e4",
+     "kind": "chart",
+     "banner": "PRICE UPAR YA NEECHE?",
+     "say": "अगर यूरो मज़बूत हुआ तो ये कीमत ऊपर जाएगी। और यूरो कमज़ोर हुआ, या डॉलर मज़बूत हुआ, तो कीमत नीचे आएगी।",
+     "cap": "Agar Euro *mazboot* hua to ye keemat upar jaayegi. Aur Euro kamzor hua, ya dollar mazboot hua, to keemat *neeche* aayegi.",
+     "v": {
+      "pair": "EUR/USD",
+      "start": 1.085,
+      "step": 0.0005,
+      "dec": 4,
+      "title": "EUR/USD",
+      "rows": [
+       "EUR = Base currency",
+       "USD = Quote currency",
+       "Euro mazboot = price upar",
+       "Dollar mazboot = price neeche"
+      ],
+      "callouts": true,
+      "note": "ILLUSTRATIVE CHART"
+     }
+    },
+    {
+     "id": "e5",
+     "kind": "compare",
+     "banner": "DONO TARAF TRADE",
+     "say": "ट्रेडर दोनों तरफ़ ट्रेड कर सकता है। कीमत ऊपर जाने का अंदाज़ा हो तो बाय, यानी ख़रीदो। नीचे जाने का अंदाज़ा हो तो सेल, यानी बेचो।",
+     "cap": "Trader *dono taraf* trade kar sakta hai. Keemat upar jaane ka andaaza ho to *BUY*, yaani khareedo. Neeche jaane ka andaaza ho to *SELL*, yaani becho.",
+     "v": {
+      "left": {
+       "title": "BUY",
+       "color": "green",
+       "rows": [
+        "Andaaza: price upar",
+        "Pehle khareedo",
+        "Baad mein becho"
+       ]
+      },
+      "right": {
+       "title": "SELL",
+       "color": "red",
+       "rows": [
+        "Andaaza: price neeche",
+        "Pehle becho",
+        "Baad mein khareedo"
+       ]
+      }
+     }
+    },
+    {
+     "id": "e6",
+     "kind": "warning",
+     "banner": "LEKIN",
+     "say": "लेकिन याद रखो, अंदाज़ा गलत भी हो सकता है, और तब नुक़सान होता है। कोई भी तरीक़ा सौ प्रतिशत सही नहीं होता।",
+     "cap": "Lekin yaad rakho, andaaza *galat* bhi ho sakta hai, aur tab *nuksaan* hota hai. Koi bhi tareeka *100%* sahi nahi hota.",
+     "v": {
+      "head": "NO 100% GUARANTEE",
+      "cards": [
+       "GALAT ANDAAZA = LOSS",
+       "RISK HAMESHA HAI"
+      ]
+     }
+    },
+    {
+     "id": "e7",
+     "kind": "chips",
+     "banner": "7 MAJOR PAIRS",
+     "say": "सबसे ज़्यादा ट्रेड होने वाले सात पेयर को मेजर पेयर कहते हैं, जैसे यूरो डॉलर, पाउंड डॉलर और डॉलर येन।",
+     "cap": "Sabse zyada trade hone wale *7 pairs* ko *major pairs* kehte hain, jaise EUR/USD, GBP/USD aur USD/JPY.",
+     "v": {
+      "items": [
+       "EUR/USD",
+       "GBP/USD",
+       "USD/JPY",
+       "USD/CHF",
+       "AUD/USD",
+       "USD/CAD",
+       "NZD/USD"
+      ]
+     }
+    },
+    {
+     "id": "e8",
+     "kind": "money",
+     "banner": "DOLLAR KA RAAJ",
+     "say": "और ध्यान दो, हर मेजर पेयर में अमेरिकी डॉलर है। बीआईएस के दो हज़ार पच्चीस के सर्वे के हिसाब से लगभग नवासी प्रतिशत ट्रेड में डॉलर एक तरफ़ होता है।",
+     "cap": "Aur dhyan do, har major pair mein *US Dollar* hai. BIS ke 2025 ke survey ke hisaab se lagbhag *89%* trades mein dollar ek taraf hota hai.",
+     "v": {
+      "pre": "",
+      "num": 89,
+      "dec": 0,
+      "suf": "%",
+      "pill": "TRADES MEIN USD · BIS 2025"
+     }
+    },
+    {
+     "id": "e9",
+     "kind": "statement",
+     "banner": "AGLE LESSON MEIN",
+     "say": "पेयर की पूरी कहानी, यानी मेजर, माइनर और एक्ज़ॉटिक पेयर, हम अगले लेसन में डिटेल में करेंगे।",
+     "cap": "Pair ki poori kahani, yaani *major*, *minor* aur *exotic* pairs, hum *agle lesson* mein detail mein karenge.",
+     "v": {
+      "lines": [
+       "MAJOR · MINOR · EXOTIC",
+       "LESSON 2 MEIN DETAIL"
+      ],
+      "hl": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "06",
+   "title": "Part 5: India mein Forex ke niyam",
+   "scenes": [
+    {
+     "id": "f1",
+     "kind": "title",
+     "banner": "",
+     "say": "अब बात करते हैं सबसे ज़रूरी हिस्से की: भारत में फ़ॉरेक्स के नियम।",
+     "cap": "Ab baat karte hain sabse zaroori hisse ki: *India* mein Forex ke *niyam*.",
+     "v": {
+      "big": "PART 5",
+      "sub": "INDIA MEIN FOREX: SACH",
+      "q": false
+     }
+    },
+    {
+     "id": "f2",
+     "kind": "points",
+     "banner": "INDIA KE NIYAM",
+     "say": "भारत में फ़ॉरेक्स फ़ेमा क़ानून और आरबीआई के नियमों के तहत आता है। भारतीय नागरिक मान्यता प्राप्त भारतीय एक्सचेंज पर ही करेंसी डेरिवेटिव में ट्रेड कर सकते हैं, जैसे एनएसई और बीएसई।",
+     "cap": "India mein Forex *FEMA* kanoon aur *RBI* ke niyamon ke tahat aata hai. Indian citizens *recognised* Indian exchange par hi currency derivatives mein trade kar sakte hain, jaise *NSE* aur *BSE*.",
+     "v": {
+      "items": [
+       "FEMA + RBI KE NIYAM",
+       "SIRF RECOGNISED EXCHANGE",
+       "JAISE NSE · BSE"
+      ]
+     }
+    },
+    {
+     "id": "f3",
+     "kind": "chips",
+     "banner": "INDIA MEIN ALLOWED PAIRS",
+     "say": "यहाँ रुपये वाले पेयर मिलते हैं, जैसे यू एस डी आई एन आर, यूरो आई एन आर, जी बी पी आई एन आर और जे पी वाई आई एन आर, और कुछ क्रॉस पेयर भी।",
+     "cap": "Yahan rupee wale pairs milte hain, jaise *USD/INR*, EUR/INR, GBP/INR aur JPY/INR, aur kuch *cross pairs* bhi.",
+     "v": {
+      "items": [
+       "USD/INR",
+       "EUR/INR",
+       "GBP/INR",
+       "JPY/INR",
+       "EUR/USD",
+       "GBP/USD",
+       "USD/JPY"
+      ],
+      "note": "Recognised Indian exchanges par"
+     }
+    },
+    {
+     "id": "f4",
+     "kind": "warning",
+     "banner": "ASLI CHETAVANI",
+     "say": "अब असली चेतावनी: बहुत सारे विदेशी ऐप और वेबसाइट भारत में फ़ॉरेक्स ट्रेडिंग का विज्ञापन करते हैं, पर उन्हें इसकी इजाज़त नहीं है।",
+     "cap": "Ab asli chetavani: bahut saare *videshi app* aur website India mein Forex trading ka vigyapan karte hain, par unhe iski *ijaazat nahi* hai.",
+     "v": {
+      "head": "UNAUTHORISED APPS",
+      "cards": [
+       "IJAAZAT NAHI",
+       "PAISA FAS SAKTA HAI"
+      ]
+     }
+    },
+    {
+     "id": "f5",
+     "kind": "points",
+     "bg": "navy",
+     "banner": "PEHLE CHECK KARO",
+     "say": "आरबीआई ने ऐसे प्लेटफ़ॉर्म की एक अलर्ट लिस्ट जारी की है। किसी भी ब्रोकर या ऐप को इस्तेमाल करने से पहले आरबीआई की वेबसाइट पर ये अलर्ट लिस्ट ज़रूर चेक करो।",
+     "cap": "RBI ne aise platforms ki ek *Alert List* jaari ki hai. Kisi bhi broker ya app ko use karne se pehle RBI ki website par ye Alert List *zaroor check* karo.",
+     "v": {
+      "items": [
+       "RBI KI WEBSITE KHOLO",
+       "ALERT LIST DEKHO",
+       "APP KA NAAM CHECK KARO"
+      ],
+      "check": true
+     }
+    },
+    {
+     "id": "f6",
+     "kind": "statement",
+     "banner": "HAMARA VAADA",
+     "say": "हमारे चैनल पर हम आपको कोई ब्रोकर या ऐप नहीं बेचेंगे। हमारा काम है आपको सही जानकारी देना।",
+     "cap": "Hamare channel par hum aapko koi *broker ya app* nahi bechenge. Hamara kaam hai aapko *sahi jaankari* dena.",
+     "v": {
+      "lines": [
+       "NO BROKER SELLING",
+       "SIRF SAHI JAANKARI"
+      ],
+      "hl": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "07",
+   "title": "Risk, recap aur next lesson",
+   "scenes": [
+    {
+     "id": "g1",
+     "kind": "warning",
+     "banner": "KADVA SACH",
+     "say": "और एक कड़वा सच: सेबी की दो हज़ार चौबीस की स्टडी के हिसाब से, शेयर बाज़ार के एफ़ एंड ओ सेगमेंट में दस में से नौ से ज़्यादा ट्रेडर्स ने नुक़सान उठाया।",
+     "cap": "Aur ek *kadva sach*: SEBI ki 2024 ki study ke hisaab se, share bazaar ke *F&O* segment mein 10 mein se 9 se zyada traders ne *nuksaan* uthaaya.",
+     "v": {
+      "head": "10 MEIN SE 9+ LOSS",
+      "cards": [
+       "F&O TRADERS (SEBI 2024)",
+       "TRADING = HIGH RISK"
+      ]
+     }
+    },
+    {
+     "id": "g2",
+     "kind": "flow",
+     "bg": "green",
+     "banner": "SAHI RAASTA",
+     "say": "फ़ॉरेक्स में भी लेवरेज की वजह से रिस्क बहुत ज़्यादा होता है। इसलिए पहले सीखो, डेमो पर प्रैक्टिस करो, फिर सोचो।",
+     "cap": "Forex mein bhi *leverage* ki wajah se risk bahut zyada hota hai. Isliye pehle *seekho*, *demo* par practice karo, phir socho.",
+     "v": {
+      "steps": [
+       "SEEKHO",
+       "DEMO PRACTICE",
+       "PHIR SOCHO"
+      ]
+     }
+    },
+    {
+     "id": "g3",
+     "kind": "notebook",
+     "banner": "AAJ KA RECAP",
+     "say": "तो आज का रिकैप: फ़ॉरेक्स यानी करेंसी की अदला-बदली। इसे बड़े बैंक और संस्थाएँ चलाते हैं। ये हफ़्ते में पाँच दिन, चौबीस घंटे खुला रहता है। करेंसी हमेशा जोड़ी में ट्रेड होती है। और भारत में सिर्फ़ मान्यता प्राप्त एक्सचेंज ही सही रास्ता है।",
+     "cap": "To aaj ka recap: Forex yaani currency ki *adla-badli*. Ise bade bank aur sansthaayein chalaate hain. Ye hafte mein 5 din, *24 ghante* khula rehta hai. Currency hamesha *jodi* mein trade hoti hai. Aur India mein sirf *recognised exchange* hi sahi raasta hai.",
+     "v": {
+      "sheet": "POORI BAAT · 5 POINTS",
+      "rows": [
+       "Forex = currency ki adla-badli",
+       "Bade bank + institutions chalate hain",
+       "5 din, 24 ghante, 4 sessions",
+       "Currency hamesha pair mein",
+       "India: sirf recognised exchange"
+      ],
+      "stamp": "RECAP"
+     }
+    },
+    {
+     "id": "g4",
+     "kind": "title",
+     "banner": "",
+     "say": "अगले लेसन में हम सीखेंगे करेंसी पेयर को पूरी गहराई से: बेस, कोट, मेजर, माइनर और एक्ज़ॉटिक पेयर।",
+     "cap": "Agle lesson mein hum seekhenge *currency pair* ko poori gehraai se: base, quote, *major*, *minor* aur *exotic* pairs.",
+     "v": {
+      "big": "NEXT: LESSON 2",
+      "sub": "CURRENCY PAIR SAMJHO",
+      "q": false
+     }
+    },
+    {
+     "id": "g5",
+     "kind": "timeline",
+     "banner": "POORA SAFAR: ZERO SE PRO",
+     "say": "और ये तो बस शुरुआत है। इस मास्टरक्लास में बयालीस लेसन हैं: बिल्कुल बेसिक से चार्ट पढ़ना, फिर टूल्स और पैटर्न, फिर प्रो लेवल के एडवांस्ड कॉन्सेप्ट्स, और आख़िर में रिस्क और ट्रेडिंग साइकोलॉजी।",
+     "cap": "Aur ye to bas *shuruaat* hai. Is masterclass mein *42 lesson* hain: bilkul basic se *chart padhna*, phir tools aur patterns, phir *PRO level* ke advanced concepts, aur aakhir mein *risk* aur trading psychology.",
+     "v": {
+      "items": [
+       [
+        "LEVEL 1",
+        "Bilkul basic"
+       ],
+       [
+        "LEVEL 2",
+        "Chart padhna"
+       ],
+       [
+        "LEVEL 3",
+        "Tools + patterns"
+       ],
+       [
+        "LEVEL 4",
+        "PRO concepts"
+       ],
+       [
+        "LEVEL 5",
+        "Risk + psychology"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "g6",
+     "kind": "statement",
+     "bg": "navy",
+     "banner": "STEP BY STEP",
+     "say": "एक के बाद एक, बिल्कुल स्टेप बाय स्टेप, ताकि आप ज़ीरो से प्रो लेवल तक ट्रेडिंग की पूरी समझ बना सको।",
+     "cap": "Ek ke baad ek, bilkul *step by step*, taaki aap *zero se PRO* level tak trading ki poori samajh bana sako.",
+     "v": {
+      "lines": [
+       "42 LESSONS",
+       "BASIC SE ADVANCE",
+       "ZERO SE PRO"
+      ],
+      "hl": 2
+     }
+    },
+    {
+     "id": "g7",
+     "kind": "subscribe",
+     "banner": "MISS MAT KARNA",
+     "say": "तो अगर आप ये पूरा सफ़र हमारे साथ करना चाहते हो, तो अभी चैनल को सब्सक्राइब करो और बेल आइकन दबा दो, ताकि अगला लेसन आप मिस न करो।",
+     "cap": "To agar aap ye *poora safar* hamare saath karna chahte ho, to abhi channel ko *subscribe* karo aur *bell icon* daba do, taaki agla lesson aap *miss* na karo.",
+     "v": {}
+    },
+    {
+     "id": "g8",
+     "kind": "statement",
+     "bg": "green",
+     "banner": "AAPKI BAARI",
+     "say": "और कमेंट में बताओ, आपने फ़ॉरेक्स के बारे में पहली बार कब सुना था? मिलते हैं अगले लेसन में!",
+     "cap": "Aur comment mein batao, aapne Forex ke baare mein *pehli baar* kab suna tha? Milte hain *agle lesson* mein!",
+     "v": {
+      "lines": [
+       "COMMENT KARO",
+       "MILTE HAIN LESSON 2 MEIN"
+      ],
+      "hl": 1
+     }
+    }
+   ]
+  }
+ ]
+}
