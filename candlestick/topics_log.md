@@ -101,3 +101,4 @@ DAY 1-40 follow the fixed pattern list in LESSON_PROMPT.md. For DAY 41+ never re
 - DAY 97 | instagram, facebook | थ्री ड्राइव्स पैटर्न (Three Drives Pattern) | 2026-12-03
 - DAY 98 | instagram, facebook | क्वासिमोडो पैटर्न (Quasimodo / Over-and-Under Pattern) | 2026-12-04
 - DAY 99 | instagram, facebook | इनवर्स क्वासिमोडो (Inverse / Bullish Quasimodo Pattern) | 2026-12-05
+- DAY 100 | instagram, facebook | बुलिश काउंटरअटैक लाइन (Bullish Counterattack Line) | 2026-12-06
