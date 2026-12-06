@@ -32,9 +32,17 @@ svg.chart{position:absolute;left:0;top:0}
 .card{width:330px;background:#0a2e18e6;border:4px solid #f7c51e;border-radius:22px;padding:14px 0 14px;text-align:center;box-shadow:0 14px 30px #0008}
 .card .n{font-size:80px;line-height:1;color:#4ade80;text-shadow:0 0 30px #22c55e}
 .card .l{font:800 23px P;color:#fff;margin-top:4px}
+.coin{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#6b4e00;
+ background:radial-gradient(circle at 35% 30%,#fff6c2 0%,#f7c51e 38%,#c99a12 75%,#8a6408 100%);
+ border:6px solid #7a5806;box-shadow:inset 0 -10px 0 #a77a0a,inset 0 0 0 10px #e8b41a,0 16px 26px #0008}
+.coin.s{background:radial-gradient(circle at 35% 30%,#ffffff 0%,#d9dde3 40%,#9aa3ad 80%,#6b7380 100%);border-color:#5b626c;color:#2f3640;
+ box-shadow:inset 0 -10px 0 #8a929c,inset 0 0 0 10px #c3c9d1,0 16px 26px #0008}
+.chips{position:absolute;top:540px;display:flex;flex-direction:column;gap:22px}
+.chip{font:800 34px P;color:#fff;background:#06200fd9;border:3px solid #ffffff30;border-radius:16px;padding:12px 26px;white-space:nowrap;box-shadow:0 10px 22px #0007}
+.chip b{font-weight:800;margin-left:14px}.up{color:#4ade80}.dn{color:#f87171}
 .disc{position:absolute;left:0;right:0;top:948px;text-align:center;font:600 24px PS;color:#ffffff88}
 </style></head><body>
-<div class="d" style="left:120px;top:300px">$</div><div class="d" style="left:2180px;top:380px">₹</div>
+
 <svg class="chart" width="2560" height="1440" viewBox="0 0 2560 1440">
  <g opacity=".22" stroke-width="6">
   <!-- left candles -->
@@ -54,12 +62,18 @@ svg.chart{position:absolute;left:0;top:0}
   fill="none" stroke="#4ade80" stroke-width="7" opacity=".28"/>
 </svg>
 <div class="ytop"></div><div class="paper"></div>
+<div class="chips" style="left:90px"><div class="chip">EUR/USD<b class="up">▲</b></div><div class="chip">GBP/USD<b class="dn">▼</b></div><div class="chip">USD/JPY<b class="up">▲</b></div></div>
+<div class="chips" style="left:2130px"><div class="chip">XAU/USD<b class="up">▲</b></div><div class="chip">USD/INR<b class="dn">▼</b></div><div class="chip">BTC/USD<b class="up">▲</b></div></div>
 <div class="safe">
  <div class="tag">FOREX TRADING · HINDI MEIN</div>
  <div class="name1">TRADE WITH</div>
  <div class="name">CAPTAIN PRAVIN</div>
  <div class="sub"><span>ZERO SE PRO</span>FOREX MASTERCLASS</div>
  <div class="list">Candlestick<i>•</i>Chart Patterns<i>•</i>Risk Management<i>•</i>Gold &amp; Bitcoin</div>
+ <div class="coin" style="left:930px;top:40px;width:170px;height:170px;font-size:110px">$</div>
+ <div class="coin s" style="left:1035px;top:150px;width:140px;height:140px;font-size:88px">€</div>
+ <div class="coin s" style="left:880px;top:200px;width:120px;height:120px;font-size:76px">£</div>
+ <div class="coin" style="left:1010px;top:286px;width:100px;height:100px;font-size:62px">¥</div>
  <div class="right">
   <div class="live"><span class="pill">LIVE</span><div class="t">ROZ RAAT 9 BAJE</div><div class="t2">YouTube par saath seekho</div></div>
   <div class="card"><div class="n">42</div><div class="l">LESSONS · BASIC SE ADVANCE</div></div>
