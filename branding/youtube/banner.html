@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@font-face{font-family:P;src:url("../../tools/fonts/Poppins-ExtraBold.ttf")}
+@font-face{font-family:PS;src:url("../../tools/fonts/Poppins-SemiBold.ttf")}
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden}
+body{position:relative;font-family:Anton;
+ background:radial-gradient(ellipse at 62% 50%,#2a9150 0%,#14592f 40%,#0a2e18 78%,#06200f 100%)}
+.d{position:absolute;color:#ffffff0d;font-size:620px;line-height:1}
+svg.chart{position:absolute;left:0;top:0}
+.ytop{position:absolute;left:-40px;right:-40px;top:-40px;height:250px;background:#f7c51e;
+ clip-path:polygon(0 0,100% 0,100% 70%,94% 80%,88% 68%,80% 82%,72% 70%,63% 84%,55% 72%,46% 85%,38% 70%,29% 83%,21% 71%,12% 84%,5% 72%,0 80%)}
+.paper{position:absolute;left:-40px;right:-40px;bottom:-40px;height:260px;background:#f3efe6;
+ clip-path:polygon(0 30%,6% 20%,12% 32%,19% 18%,27% 30%,34% 16%,42% 28%,50% 15%,58% 29%,66% 17%,74% 31%,82% 18%,90% 30%,100% 16%,100% 100%,0 100%)}
+/* safe area 1546x423 centred: x 507-2053, y 508-931 */
+.safe{position:absolute;left:507px;top:508px;width:1546px;height:423px}
+.tag{position:absolute;left:0;top:0;font-size:42px;color:#111;background:#f7c51e;padding:4px 26px 6px;
+ transform:skewX(-8deg);box-shadow:6px 6px 0 #111}
+.name1{position:absolute;left:0;top:78px;font-size:84px;line-height:1;color:#fff;transform:skewX(-7deg);
+ text-shadow:4px 4px 0 #111,8px 8px 0 #111}
+.name{position:absolute;left:0;top:150px;font-size:140px;line-height:1;color:#f7c51e;transform:skewX(-7deg);white-space:nowrap;
+ text-shadow:5px 5px 0 #111,10px 10px 0 #111,14px 14px 0 #111,20px 26px 34px rgba(0,0,0,.5)}
+.sub{position:absolute;left:0;top:300px;font-size:50px;color:#fff;transform:skewX(-7deg);white-space:nowrap}
+.sub span{background:#22c55e;color:#111;padding:0 16px;box-shadow:5px 5px 0 #111;margin-right:20px}
+.list{position:absolute;left:4px;top:372px;font:600 27px PS;color:#d9f99d;white-space:nowrap}
+.list i{font-style:normal;color:#f7c51e;margin:0 10px}
+.right{position:absolute;right:0;top:0;width:360px;height:423px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.live{text-align:center;font:800 30px P;color:#fff}
+.live .pill{display:inline-block;background:#dc2626;padding:10px 30px;border-radius:50px;font-size:38px;box-shadow:0 0 34px #dc2626aa}
+.live .pill:before{content:"";display:inline-block;width:20px;height:20px;border-radius:50%;background:#fff;margin-right:14px;vertical-align:4px}
+.live .t{margin-top:12px;font-size:36px}
+.live .t2{margin-top:2px;font:600 24px PS;color:#bbf7d0}
+.card{width:330px;background:#0a2e18e6;border:4px solid #f7c51e;border-radius:22px;padding:14px 0 14px;text-align:center;box-shadow:0 14px 30px #0008}
+.card .n{font-size:80px;line-height:1;color:#4ade80;text-shadow:0 0 30px #22c55e}
+.card .l{font:800 23px P;color:#fff;margin-top:4px}
+.disc{position:absolute;left:0;right:0;top:948px;text-align:center;font:600 24px PS;color:#ffffff88}
+</style></head><body>
+<div class="d" style="left:120px;top:300px">$</div><div class="d" style="left:2180px;top:380px">₹</div>
+<svg class="chart" width="2560" height="1440" viewBox="0 0 2560 1440">
+ <g opacity=".22" stroke-width="6">
+  <!-- left candles -->
+  <line x1="110" y1="760" x2="110" y2="980" stroke="#ef4444"/><rect x="88" y="790" width="44" height="150" fill="#ef4444"/>
+  <line x1="190" y1="820" x2="190" y2="1060" stroke="#ef4444"/><rect x="168" y="850" width="44" height="160" fill="#ef4444"/>
+  <line x1="270" y1="900" x2="270" y2="1110" stroke="#22c55e"/><rect x="248" y="940" width="44" height="120" fill="#22c55e"/>
+  <line x1="350" y1="800" x2="350" y2="1000" stroke="#22c55e"/><rect x="328" y="830" width="44" height="140" fill="#22c55e"/>
+  <line x1="430" y1="700" x2="430" y2="880" stroke="#22c55e"/><rect x="408" y="720" width="44" height="130" fill="#22c55e"/>
+  <!-- right candles -->
+  <line x1="2150" y1="1000" x2="2150" y2="1180" stroke="#22c55e"/><rect x="2128" y="1020" width="44" height="120" fill="#22c55e"/>
+  <line x1="2230" y1="900" x2="2230" y2="1080" stroke="#ef4444"/><rect x="2208" y="930" width="44" height="110" fill="#ef4444"/>
+  <line x1="2310" y1="820" x2="2310" y2="1020" stroke="#22c55e"/><rect x="2288" y="850" width="44" height="140" fill="#22c55e"/>
+  <line x1="2390" y1="700" x2="2390" y2="900" stroke="#22c55e"/><rect x="2368" y="720" width="44" height="150" fill="#22c55e"/>
+  <line x1="2470" y1="600" x2="2470" y2="800" stroke="#22c55e"/><rect x="2448" y="620" width="44" height="150" fill="#22c55e"/>
+ </g>
+ <polyline points="0,1180 260,1090 480,1130 760,980 1020,1040 1300,900 1560,950 1840,780 2100,830 2360,640 2560,560"
+  fill="none" stroke="#4ade80" stroke-width="7" opacity=".28"/>
+</svg>
+<div class="ytop"></div><div class="paper"></div>
+<div class="safe">
+ <div class="tag">FOREX TRADING · HINDI MEIN</div>
+ <div class="name1">TRADE WITH</div>
+ <div class="name">CAPTAIN PRAVIN</div>
+ <div class="sub"><span>ZERO SE PRO</span>FOREX MASTERCLASS</div>
+ <div class="list">Candlestick<i>•</i>Chart Patterns<i>•</i>Risk Management<i>•</i>Gold &amp; Bitcoin</div>
+ <div class="right">
+  <div class="live"><span class="pill">LIVE</span><div class="t">ROZ RAAT 9 BAJE</div><div class="t2">YouTube par saath seekho</div></div>
+  <div class="card"><div class="n">42</div><div class="l">LESSONS · BASIC SE ADVANCE</div></div>
+ </div>
+</div>
+<div class="disc">Sirf education. Financial advice nahi. Forex/CFD trading mein high risk hai.</div>
+</body></html>
