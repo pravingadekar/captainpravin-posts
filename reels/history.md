@@ -30,3 +30,4 @@
 - Format ideas from kingcryptocalls Df-GtvePpnV and dilsetrader.in DgbtMZNSZJL; own scripts, recovery-math / R-math angles, cream Market Story visuals, ratan voice, upbeat music.
 - Scheduled: FB 5 Dec 11:00 + 12:00, IG trial 5 Dec 12:00 + 16:00, YT 6 Dec 17:00 (BTC) and 7 Dec 16:00 (Roadmap).
 28-2026-12-10 | Fed Rate Hike +0.25% (4.00-4.25%) + aaj 7 PM US CPI (editorial news, hf_reel_editorial_fed.py; ref genzfinancer DgvXCYBpQW0) | RATE ▲ / AAJ 7:00 PM | FB+IG trial 06:05 | 461691715 (no YT, Pravin: FB+IG kaafi)
+29-2026-12-10 | US CPI result Nov: headline 3.7% / core 2.9% = forecast ke barabar (editorial news, hf_reel_editorial_cpi.py, inline scenario) | 3.7% = FORECAST KE BARABAR | FB+IG trial 19:15 | 462425376 (no YT, Pravin: FB+IG kaafi)
