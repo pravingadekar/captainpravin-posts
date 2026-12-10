@@ -1,0 +1,58 @@
+[
+  {
+    "ist": "2026-12-10T14:00:00+05:30",
+    "currency": "CHF",
+    "title": "SNB Monetary Policy Assessment",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "ist": "2026-12-10T14:00:00+05:30",
+    "currency": "CHF",
+    "title": "SNB Policy Rate",
+    "impact": "High",
+    "forecast": "0.00%",
+    "previous": "0.00%"
+  },
+  {
+    "ist": "2026-12-10T14:30:00+05:30",
+    "currency": "CHF",
+    "title": "SNB Press Conference",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "ist": "2026-12-10T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Core CPI m/m",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+  },
+  {
+    "ist": "2026-12-10T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Core CPI y/y",
+    "impact": "High",
+    "forecast": "2.9%",
+    "previous": "2.6%"
+  },
+  {
+    "ist": "2026-12-10T19:00:00+05:30",
+    "currency": "USD",
+    "title": "CPI m/m",
+    "impact": "High",
+    "forecast": "-0.1%",
+    "previous": "0.4%"
+  },
+  {
+    "ist": "2026-12-10T19:00:00+05:30",
+    "currency": "USD",
+    "title": "CPI y/y",
+    "impact": "High",
+    "forecast": "3.7%",
+    "previous": "3.7%"
+  }
+]
