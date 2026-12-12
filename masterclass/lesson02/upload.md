@@ -1,7 +1,7 @@
 # Lesson 2 — YouTube upload (long video, 16:9) + Instagram reel
 
 Files: `video.mp4` (about 11:21), `notes/Forex_Masterclass_Lesson2_Notes.pdf` (free PDF notes, 8 pages), `reel/reel_final.mp4` (Instagram/Facebook 9:16, 66 s: opener with the benefit first (free PDF, comment PDF) + hook + golden rule + CTA "comment PDF" + "poori masterclass YouTube pe free, subscribe karo").
-Brand: Trade With Captain Pravin (Metricool 7732528). **Reel scheduled 12 Dec 2026 18:00 IST: IG TRIAL_REEL Metricool id 464919638, FB REEL id 464919647, first comment = PDF link (pin it by hand after publish)** (Pravin said "Haan, schedule karo"). YouTube long video: not scheduled yet, ask Pravin first.
+Brand: Trade With Captain Pravin (Metricool 7732528). **Reel scheduled 12 Dec 2026 18:00 IST: IG TRIAL_REEL Metricool id 464919638, FB REEL id 464919647, first comment = PDF link (pin it by hand after publish)** (Pravin said "Haan, schedule karo"). YouTube long video: scheduled 12 Dec 2026 17:30 IST, Metricool id 464927204 (video_web.mp4 94 MB, thumb.jpg, title option 1, first comment = PDF link + quiz; pin it and add to the playlist by hand).
 Settings: Not made for kids · Altered/synthetic content = YES (AI visuals + AI voice) · Category: Education ·
 Playlist: "Forex Masterclass Hindi | Zero se Pro" · Language: Hindi.
 
