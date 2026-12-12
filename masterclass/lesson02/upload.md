@@ -1,11 +1,11 @@
 # Lesson 2 — YouTube upload (long video, 16:9) + Instagram reel
 
 Files: `video.mp4` (about 11:21), `notes/Forex_Masterclass_Lesson2_Notes.pdf` (free PDF notes, 8 pages), `reel/reel_final.mp4` (Instagram/Facebook 9:16, 66 s: opener with the benefit first (free PDF, comment PDF) + hook + golden rule + CTA "comment PDF" + "poori masterclass YouTube pe free, subscribe karo").
-Brand: Trade With Captain Pravin (Metricool 7732528). **Not scheduled yet: ask Pravin first.**
+Brand: Trade With Captain Pravin (Metricool 7732528). **Reel scheduled 12 Dec 2026 18:00 IST: IG TRIAL_REEL Metricool id 464918821, FB REEL id 464918833** (Pravin said "Haan, schedule karo"). YouTube long video: not scheduled yet, ask Pravin first.
 Settings: Not made for kids · Altered/synthetic content = YES (AI visuals + AI voice) · Category: Education ·
 Playlist: "Forex Masterclass Hindi | Zero se Pro" · Language: Hindi.
 
-PDF link (after push to GitHub): https://raw.githubusercontent.com/pravingadekar/captainpravin-posts/main/masterclass/lesson02/notes/Forex_Masterclass_Lesson2_Notes.pdf
+PDF link (live, pushed 12 Dec 2026): https://raw.githubusercontent.com/pravingadekar/captainpravin-posts/main/masterclass/lesson02/notes/Forex_Masterclass_Lesson2_Notes.pdf
 Policy: the PDF is free for everyone, with no condition (no "comment/subscribe karo to milega"). YT_POLICY rule 4.
 
 ## Title (pick one)
@@ -15,7 +15,7 @@ Policy: the PDF is free for everyone, with no condition (no "comment/subscribe k
 ## Description
 USD/JPY 155 aur EUR/USD 1.08: kya Yen sasta hai? Is lesson mein currency pair ko zero se, poori gehraai se samjho: base aur quote currency, price kaise padhe, buy/sell, bid/ask aur spread, 7 major pairs, minor (cross) pairs, exotic pairs, aur beginners ki 5 badi galtiyan.
 
-📄 Is lesson ke poore notes (examples + quiz ke saath) FREE PDF mein: <PDF link>
+📄 Is lesson ke poore notes (examples + quiz ke saath) FREE PDF mein: https://raw.githubusercontent.com/pravingadekar/captainpravin-posts/main/masterclass/lesson02/notes/Forex_Masterclass_Lesson2_Notes.pdf
 
 Ye "Forex Masterclass Hindi | Zero se Pro" course ka Lesson 2 hai. Lesson 1 (Forex kya hai?) pehle dekho.
 
@@ -46,7 +46,7 @@ AI generated: Is video ke visuals aur voice AI se banaye gaye hain.
 currency pair kya hai, forex currency pair, base and quote currency, major minor exotic pairs, bid ask spread hindi, forex masterclass, forex course hindi, forex for beginners, forex trading hindi, eur usd kya hai, usd jpy, cross currency pairs, forex basics hindi, captain pravin, trade with captain pravin
 
 ## Pinned comment
-📄 Lesson 2 ke free PDF notes: <PDF link>
+📄 Lesson 2 ke free PDF notes: https://raw.githubusercontent.com/pravingadekar/captainpravin-posts/main/masterclass/lesson02/notes/Forex_Masterclass_Lesson2_Notes.pdf
 Quiz: USD/JPY 150 se 152 gaya, Yen mazboot hua ya kamzor? Aur aapko kaun sa pair sabse interesting laga? Comment mein batao!
 
 ## Instagram / Facebook reel (reel/reel_final.mp4) caption
