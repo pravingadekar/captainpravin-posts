@@ -1,6 +1,6 @@
 # Lesson 2 — YouTube upload (long video, 16:9) + Instagram reel
 
-Files: `video.mp4` (about 11:21), `notes/Forex_Masterclass_Lesson2_Notes.pdf` (free PDF notes, 8 pages), `reel/reel.mp4` (Instagram 9:16).
+Files: `video.mp4` (about 11:21), `notes/Forex_Masterclass_Lesson2_Notes.pdf` (free PDF notes, 8 pages), `reel/reel_final.mp4` (Instagram/Facebook 9:16, 66 s: hook + golden rule + CTA "comment PDF" + "poori masterclass YouTube pe free, subscribe karo").
 Brand: Trade With Captain Pravin (Metricool 7732528). **Not scheduled yet: ask Pravin first.**
 Settings: Not made for kids · Altered/synthetic content = YES (AI visuals + AI voice) · Category: Education ·
 Playlist: "Forex Masterclass Hindi | Zero se Pro" · Language: Hindi.
@@ -49,7 +49,9 @@ currency pair kya hai, forex currency pair, base and quote currency, major minor
 📄 Lesson 2 ke free PDF notes: <PDF link>
 Quiz: USD/JPY 150 se 152 gaya, Yen mazboot hua ya kamzor? Aur aapko kaun sa pair sabse interesting laga? Comment mein batao!
 
-## Instagram reel (reel/reel.mp4) caption
+## Instagram / Facebook reel (reel/reel_final.mp4) caption
+IG/FB only. "Comment PDF" is allowed there (YT_POLICY note); reply to each "PDF" comment with the link. No "subscribe karo to free milega" and no "₹30000 ka" claim (rule 4/5).
+
 155 bada ya 1.08? Kya Yen sasta hai? 🤔
 
 Currency pair padhne ka GOLDEN RULE:
@@ -57,7 +59,9 @@ Currency pair padhne ka GOLDEN RULE:
 ✅ Price neeche = base kamzor, quote mazboot
 ✅ Alag base wale pairs ke numbers compare mat karo
 
-Poora Lesson 2 (major, minor, exotic pairs + bid/ask + 5 galtiyan) hamare YouTube par: Forex Masterclass Hindi | Zero se Pro. Free PDF notes ka link bhi wahin description mein hai.
+📄 Ye sab detail mein PDF notes mein hai (8 pages + quiz). PDF chahiye? Comment mein PDF likho!
+
+▶️ Poori Forex Masterclass (42 lessons, zero se pro) YouTube par sabke liye bilkul free hai. Agla lesson miss na ho, to YouTube par Trade With Captain Pravin ko subscribe karo.
 
 Quiz: USD/JPY 150 se 152 gaya. Yen mazboot hua ya kamzor? Comment karo!
 
