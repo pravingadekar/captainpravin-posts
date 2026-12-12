@@ -1,4 +1,4 @@
-"""CTA ending for the Lesson 2 Instagram reel: (1) PDF notes -> "comment PDF", (2) full masterclass free on YouTube -> subscribe.
+"""Opener + ending for the Lesson 2 IG/FB reel (user 12 Dec: "shuru mein hi benefit dikhao"):\nopener = PDF notes -> "comment PDF" (card1, cta0), ending = full masterclass free on YouTube -> subscribe (card2, cta2).
 
   python masterclass/lesson02/reel/make_cta.py      (after make_reel.py)
 Writes cta1.wav/cta2.wav (Sarvam sunny_hi_reels, same voice as the lesson), card1.png/card2.png, reel_final.mp4.
@@ -15,6 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(LESSON))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 LINES = {
+    "cta0": "करेंसी पेयर का पूरा लेसन, और साथ में फ़्री पीडीएफ़ नोट्स। पीडीएफ़ चाहिए, तो अभी कमेंट में लिखो, पीडीएफ़।",
     "cta1": "ये सब, और इससे भी ज़्यादा, पूरी डिटेल में एक पीडीएफ़ में दिया है। पीडीएफ़ चाहिए, तो कमेंट में लिखो, पीडीएफ़।",
     "cta2": "और पूरी फ़ॉरेक्स मास्टरक्लास, बयालीस लेसन, ज़ीरो से प्रो तक, यूट्यूब पर सबके लिए बिल्कुल फ़्री है। "
             "अगला लेसन मिस न हो, तो यूट्यूब पर ट्रेड विद कैप्टन प्रवीण को सब्सक्राइब करो।",
@@ -59,7 +60,7 @@ def card1(path):
     im = Image.new("RGB", (W, H))
     d = ImageDraw.Draw(im)
     paper(d)
-    center(d, 210, "YE SAB DETAIL MEIN", 74)
+    center(d, 210, "CURRENCY PAIR LESSON +", 70)
     center(d, 310, "FREE PDF NOTES", 96, fg="#111", bg="#f7c51e")
     pc = Image.open(cover).convert("RGB").crop((0, 0, 794, 980)).resize((560, 691))
     sheet = Image.new("RGB", (580, 711), "#111")
@@ -100,7 +101,23 @@ def card2(path):
     im.save(path)
 
 
+def clip(card, voice, dur, mu_at, out, fade=True):
+    """One card with a slow punch-in zoom, the voice (0.2 s in) over a soft bed of the lesson's own music."""
+    fps = 30
+    music = os.path.join(LESSON, "hf", "music.wav")
+    fv = ",fade=t=in:st=0:d=0.2" if fade else ""
+    flt = (f"[0:v]scale=1188:2112,zoompan=z='min(1+0.0012*on,1.08)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"
+           f":d={int(dur * fps)}:s={W}x{H}:fps={fps}{fv},setsar=1[v];"
+           f"[1:a]adelay=200|200,apad=whole_dur={dur:.3f},aresample=48000[vo];"
+           f"[2:a]atrim=start={mu_at}:duration={dur:.3f},asetpts=PTS-STARTPTS,volume=0.09,aresample=48000[mu];"
+           f"[vo][mu]amix=inputs=2:duration=first:normalize=0[a]")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", card, "-i", voice, "-i", music, "-filter_complex", flt,
+                    "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", out], check=True)
+
+
 def main():
+    """Final reel = opener (benefit first: PDF, comment PDF) + lesson cut + end card (masterclass free on YouTube)."""
     from longform_tts_sarvam import tts
     lens = {}
     for k, txt in LINES.items():
@@ -108,30 +125,19 @@ def main():
         if not os.path.exists(p):
             open(p, "wb").write(tts(txt, CFG))
         lens[k] = wav_len(p)
-    card1(os.path.join(HERE, "card1.png"))
-    card2(os.path.join(HERE, "card2.png"))
-    d1, d2 = lens["cta1"] + 0.5, lens["cta2"] + 0.9
-    music = os.path.join(LESSON, "hf", "music.wav")
-    out = os.path.join(HERE, "cta.mp4")
-    fps = 30
-    zp = lambda d, i: (f"[{i}:v]scale=1188:2112,zoompan=z='min(1+0.0012*on,1.08)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"  # noqa: E731
-                       f":d={int(d * fps)}:s={W}x{H}:fps={fps},fade=t=in:st=0:d=0.2,setsar=1[c{i}]")
-    flt = [zp(d1, 0), zp(d2, 1), "[c0][c1]concat=n=2:v=1:a=0[v]",
-           f"[2:a]adelay=200|200,apad=whole_dur={d1:.3f}[x1];[3:a]adelay=200|200,apad=whole_dur={d2:.3f}[x2];"
-           f"[x1][x2]concat=n=2:v=0:a=1,aresample=48000[vo];"
-           f"[4:a]atrim=start=300:duration={d1 + d2:.3f},asetpts=PTS-STARTPTS,volume=0.09,aresample=48000[mu];"
-           f"[vo][mu]amix=inputs=2:duration=first:normalize=0,volume=1.0[a]"]
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(HERE, "card1.png"),
-                    "-i", os.path.join(HERE, "card2.png"), "-i", os.path.join(HERE, "cta1.wav"),
-                    "-i", os.path.join(HERE, "cta2.wav"), "-i", music, "-filter_complex", ";".join(flt),
-                    "-map", "[v]", "-map", "[a]", "-t", f"{d1 + d2:.3f}", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", out], check=True)
-    final = os.path.join(HERE, "reel_final.mp4")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(HERE, "reel.mp4"), "-i", out, "-filter_complex",
-                    "[0:v]setsar=1[v0];[1:v]setsar=1[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+    j = lambda n: os.path.join(HERE, n)  # noqa: E731
+    card1(j("card1.png"))
+    card2(j("card2.png"))
+    d0, d2 = lens["cta0"] + 0.45, lens["cta2"] + 0.9
+    clip(j("card1.png"), j("cta0.wav"), d0, 280, j("open.mp4"), fade=False)
+    clip(j("card2.png"), j("cta2.wav"), d2, 300, j("end.mp4"))
+    final = j("reel_final.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", j("open.mp4"), "-i", j("reel.mp4"), "-i", j("end.mp4"),
+                    "-filter_complex", "[0:v]setsar=1[v0];[1:v]setsar=1[v1];[2:v]setsar=1[v2];"
+                    "[1:a]aresample=48000[a1];[v0][0:a][v1][a1][v2][2:a]concat=n=3:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
                     "-r", "30", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", final], check=True)
-    print("cta", round(d1, 2), round(d2, 2), "->", final)
+    print("open", round(d0, 2), "end", round(d2, 2), "->", final)
 
 
 if __name__ == "__main__":

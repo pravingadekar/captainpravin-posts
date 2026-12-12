@@ -55,9 +55,10 @@ def frame(path):
     line(430, "YEN SASTA HAI?", 92, bg="#22c55e")
     # video slot 1188x668 cropped to 1080x668 at y=640
     d.rectangle((0, 632, W, 640 + 668 + 8), fill="#111")
-    line(1370, "PAIR PADHNE KA", 62)
-    line(1450, "GOLDEN RULE", 86, bg="#f7c51e")
-    line(1610, "POORA LESSON 2: YOUTUBE PAR", 40)
+    # benefit stays on screen the whole reel (user 12 Dec 2026)
+    line(1370, "FREE PDF NOTES CHAHIYE?", 60)
+    line(1455, "COMMENT KARO: PDF", 78, bg="#22c55e")
+    line(1615, "POORI MASTERCLASS: YOUTUBE PE FREE", 38)
     d.text((60, 1700), "AI generated visuals & voice · Sirf education, financial advice nahi", font=F(fb, 24), fill="#555")
     im.save(path)
 
