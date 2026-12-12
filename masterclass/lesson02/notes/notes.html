@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<title>Forex Masterclass Lesson 2 - Currency Pair Samjho (Notes)</title>
+<style>
+@font-face{font-family:Pop;src:url("../../../tools/fonts/Poppins-Regular.ttf")}
+@font-face{font-family:Pop;font-weight:600;src:url("../../../tools/fonts/Poppins-SemiBold.ttf")}
+@font-face{font-family:Pop;font-weight:800;src:url("../../../tools/fonts/Poppins-ExtraBold.ttf")}
+@page{size:A4;margin:16mm 15mm 18mm}
+*{box-sizing:border-box}
+body{font-family:Pop,'Segoe UI',sans-serif;font-size:10.6pt;line-height:1.55;color:#1a1a1a;margin:0}
+h1,h2,h3{font-weight:800;line-height:1.2;margin:0}
+.cover{height:248mm;isolation:isolate;display:flex;flex-direction:column;justify-content:center;background:#f3efe6;border-radius:6mm;padding:18mm;
+ position:relative;overflow:hidden;page-break-after:always}
+.cover:before{content:"";position:absolute;left:-20mm;top:-12mm;width:120mm;height:34mm;background:#f7c51e;transform:rotate(-6deg)}
+.cover:after{content:"";position:absolute;right:-24mm;bottom:-10mm;width:130mm;height:36mm;background:#f7c51e;transform:rotate(-5deg)}
+.kick{display:inline-block;background:#111;color:#f7c51e;font-weight:800;font-size:11pt;padding:2mm 5mm;border-radius:10mm;letter-spacing:.05em;position:relative;z-index:1}
+.cover h1{font-size:44pt;margin:7mm 0 3mm;position:relative;z-index:1}
+.cover h1 span{background:#22c55e;padding:0 3mm}
+.cover .sub{font-size:15pt;font-weight:600;color:#333;position:relative;z-index:1}
+.cover .brand{margin-top:16mm;font-weight:800;font-size:13pt;position:relative;z-index:1}
+.cover .brand i{color:#22c55e;font-style:normal}
+.cover ul{position:relative;z-index:1;margin:8mm 0 0;padding-left:6mm;font-size:12pt}
+h2{font-size:17pt;margin:9mm 0 3mm;padding:2mm 4mm;background:#f7c51e;display:table;transform:skewX(-6deg);break-after:avoid;page-break-after:avoid}
+h2 b{display:inline-block;transform:skewX(6deg)}
+h3{font-size:12.5pt;margin:5mm 0 2mm;break-after:avoid;page-break-after:avoid}
+h3+p,h3+ul,h3+table{break-before:avoid}
+p{margin:0 0 2.5mm}
+.k{background:#22c55e;color:#111;font-weight:800;padding:0 1.2mm}
+.box{border:2px solid #111;border-radius:3mm;padding:3mm 4.5mm;margin:3mm 0;background:#fff;box-shadow:2mm 2mm 0 #111;page-break-inside:avoid}
+.box.y{background:#fff8d6}.box.g{background:#e8f8ee}.box.r{background:#fdecec;border-color:#b91c1c;box-shadow:2mm 2mm 0 #b91c1c}
+.box .t{font-weight:800;font-size:11pt;margin-bottom:1mm}
+table{border-collapse:collapse;width:100%;margin:2.5mm 0 4mm;font-size:9.8pt;page-break-inside:avoid}
+th{background:#111;color:#fff;text-align:left;padding:1.8mm 2.5mm;font-weight:800}
+td{border-bottom:1px solid #ddd;padding:1.6mm 2.5mm;vertical-align:top}
+tr:nth-child(even) td{background:#faf7f0}
+.mono{font-family:Consolas,monospace;font-weight:700}
+ul,ol{margin:1mm 0 3mm;padding-left:6mm}li{margin:.8mm 0}
+.pb{page-break-before:always}
+.foot{margin-top:8mm;font-size:8.8pt;color:#555;border-top:1px solid #ccc;padding-top:3mm}
+.ans{font-size:9.8pt}
+.toc li{margin:1.2mm 0}
+</style></head><body>
+
+<section class="cover">
+ <div><span class="kick">FOREX MASTERCLASS HINDI · ZERO SE PRO</span></div>
+ <h1>LESSON 2:<br><span>CURRENCY PAIR</span> SAMJHO</h1>
+ <div class="sub">Base, Quote, Bid/Ask, Major, Minor aur Exotic pairs: poore notes, examples aur quiz</div>
+ <ul class="toc">
+  <li>Base aur Quote currency: price kaise padhe</li>
+  <li>Pair ke naam ka raaz (ISO 4217)</li>
+  <li>Buy, Sell, Long, Short, Bid, Ask aur Spread</li>
+  <li>7 Major pairs, Minor (cross) pairs, Exotic pairs</li>
+  <li>Beginners ki 5 galtiyan + practice quiz</li>
+ </ul>
+ <div class="brand">TRADE WITH <i>/</i> CAPTAIN PRAVIN · @tradewithcaptainpravin</div>
+</section>
+
+<h2><b>1. Pair kya hota hai? (chhota revision)</b></h2>
+<p>Forex mein aap kabhi ek currency akele nahi khareedte. Currency hamesha <span class="k">jodi (pair)</span> mein trade hoti hai,
+kyunki jab aap ek currency khareedte ho, usi waqt doosri currency bech rahe hote ho. Isiliye har price do currencies ka rishta batati hai.</p>
+<div class="box y"><div class="t">Shuruaat ka sawaal</div>
+Screen par likha hai <span class="mono">EUR/USD = 1.0850</span> aur <span class="mono">USD/JPY = 155.00</span>. Kya Yen, Euro se sasta hai?
+<b>Nahi.</b> Dono numbers alag cheez naapte hain, kyunki dono pairs ka <b>base alag</b> hai. Is lesson ke baad aap ye khud samjha paoge.</div>
+
+<h2><b>2. Base aur Quote currency</b></h2>
+<p>Pair ko hamesha aise likhte hain: <span class="mono">BASE / QUOTE</span>. Jaise <span class="mono">GBP/USD</span>:</p>
+<ul>
+ <li><b>Base currency</b> = pehli (baayin) currency = <b>GBP</b> (British Pound)</li>
+ <li><b>Quote currency</b> = doosri (daayin) currency = <b>USD</b> (US Dollar)</li>
+</ul>
+<div class="box g"><div class="t">Niyam no. 1</div>
+Base currency ki matra hamesha <b>1</b> hoti hai. Price batati hai ki <b>1 base currency khareedne ke liye kitni quote currency</b> chahiye.</div>
+<table>
+ <tr><th>Pair</th><th>Example price</th><th>Matlab</th></tr>
+ <tr><td class="mono">GBP/USD</td><td class="mono">1.27</td><td>1 Pound = 1.27 US Dollar</td></tr>
+ <tr><td class="mono">USD/INR</td><td class="mono">88.00</td><td>1 US Dollar = 88 Rupaye</td></tr>
+ <tr><td class="mono">EUR/USD</td><td class="mono">1.0850</td><td>1 Euro = 1.0850 US Dollar</td></tr>
+ <tr><td class="mono">USD/JPY</td><td class="mono">155.00</td><td>1 US Dollar = 155 Japanese Yen</td></tr>
+</table>
+<p style="font-size:9pt;color:#555">(Ye sab example prices hain, sirf samjhane ke liye. Asli price har pal badalti hai.)</p>
+
+<h3>Price upar ya neeche gayi to kya matlab?</h3>
+<p>Maan lo <span class="mono">USD/INR</span> 88 se 90 ho gaya. Ab 1 dollar ke liye 88 ki jagah 90 rupaye dene padenge.
+Yaani <b>dollar mazboot</b> hua aur <b>rupaya kamzor</b>.</p>
+<div class="box y"><div class="t">GOLDEN RULE (ise yaad kar lo)</div>
+<table style="margin:1mm 0 0">
+ <tr><th>Pair ki price</th><th>Base currency</th><th>Quote currency</th></tr>
+ <tr><td><b>Upar gayi</b></td><td>Mazboot hui</td><td>Kamzor hui</td></tr>
+ <tr><td><b>Neeche gayi</b></td><td>Kamzor hui</td><td>Mazboot hui</td></tr>
+</table></div>
+<h3>Bada number = mehnga? Nahi!</h3>
+<p><span class="mono">USD/JPY 155</span> ka base Dollar hai, aur <span class="mono">EUR/USD 1.085</span> ka base Euro hai. Alag base ke numbers ki
+tulna karna galat hai. Yen ki "keemat" chhoti dikhti hai kyunki Japan ki currency ki ek unit ki value hi chhoti rakhi gayi hai;
+isse ye pata nahi chalta ki currency mazboot hai ya kamzor. Mazboot/kamzor sirf <b>price ke badalne</b> se pata chalta hai.</p>
+<h3>Pair ulta karo to price bhi ulti</h3>
+<p>Agar <span class="mono">USD/INR = 88</span>, to <span class="mono">INR/USD = 1 ÷ 88 ≈ 0.0114</span>. Yaani 1 rupaya = lagbhag 0.0114 dollar.
+Formula: <b>ulta pair = 1 ÷ seedha pair</b>.</p>
+
+<h2><b>3. Pair ke naam ka raaz</b></h2>
+<p>Har currency ka ek international 3-akshar ka code hota hai, jise <b>ISO 4217</b> kehte hain. Aam taur par <b>pehle 2 akshar = desh</b>,
+<b>teesra akshar = currency</b>.</p>
+<table>
+ <tr><th>Code</th><th>Currency</th><th>Desh / area</th><th>Trader nickname</th></tr>
+ <tr><td class="mono">USD</td><td>US Dollar</td><td>United States</td><td>Greenback, Buck</td></tr>
+ <tr><td class="mono">INR</td><td>Indian Rupee</td><td>India</td><td>-</td></tr>
+ <tr><td class="mono">EUR</td><td>Euro</td><td>20+ European desh (saajha currency)</td><td>Fiber (EUR/USD)</td></tr>
+ <tr><td class="mono">GBP</td><td>British Pound</td><td>Great Britain (UK)</td><td>Cable (GBP/USD)</td></tr>
+ <tr><td class="mono">JPY</td><td>Japanese Yen</td><td>Japan</td><td>-</td></tr>
+ <tr><td class="mono">CHF</td><td>Swiss Franc</td><td>Switzerland (Latin: Confoederatio Helvetica)</td><td>Swissie</td></tr>
+ <tr><td class="mono">AUD</td><td>Australian Dollar</td><td>Australia</td><td>Aussie</td></tr>
+ <tr><td class="mono">CAD</td><td>Canadian Dollar</td><td>Canada</td><td>Loonie</td></tr>
+ <tr><td class="mono">NZD</td><td>New Zealand Dollar</td><td>New Zealand</td><td>Kiwi</td></tr>
+</table>
+<div style="break-inside:avoid"><h3>Kaun pehle likha jaata hai?</h3>
+<p>Market ka ek purana tay kram hai. Jo currency is list mein upar hai, wo pair mein pehle (base) aati hai:</p>
+<div class="box"><b>EUR</b> &gt; <b>GBP</b> &gt; <b>AUD</b> &gt; <b>NZD</b> &gt; <b>USD</b> &gt; <b>CAD</b> &gt; <b>CHF</b> &gt; <b>JPY</b></div></div>
+<p>Isiliye hamesha <span class="mono">EUR/USD</span> dikhega (USD/EUR nahi), <span class="mono">GBP/JPY</span> dikhega (JPY/GBP nahi),
+aur <span class="mono">USD/JPY</span> dikhega (JPY/USD nahi).</p>
+
+<h2><b>4. Buy, Sell, Bid, Ask aur Spread</b></h2>
+<h3>Ek trade = do currency</h3>
+<table>
+ <tr><th>Aap karte ho</th><th>Base currency</th><th>Quote currency</th><th>Andaaza</th><th>Trader ki bhasha</th></tr>
+ <tr><td><b>BUY</b> EUR/USD</td><td>Euro khareedte ho</td><td>Dollar bechte ho</td><td>Price upar jaayegi</td><td>Long jaana</td></tr>
+ <tr><td><b>SELL</b> EUR/USD</td><td>Euro bechte ho</td><td>Dollar khareedte ho</td><td>Price neeche jaayegi</td><td>Short jaana</td></tr>
+</table>
+<p>Yaani price upar jaaye ya neeche, dono taraf trade ho sakta hai, aur <b>dono taraf nuksaan ka risk</b> bhi hai. Andaaza galat ho sakta hai.</p>
+<h3>Har pair ki do price: Bid aur Ask</h3>
+<ul>
+ <li><b>Bid</b> = wo price jis par aap <b>bech (SELL)</b> sakte ho. Ye thodi kam hoti hai.</li>
+ <li><b>Ask</b> = wo price jis par aap <b>khareed (BUY)</b> sakte ho. Ye thodi zyada hoti hai.</li>
+ <li><b>Spread</b> = Ask - Bid. Ye trade ka <b>pehla kharcha</b> hai.</li>
+</ul>
+<div class="box g"><div class="t">Example</div>
+EUR/USD: Bid <span class="mono">1.0850</span>, Ask <span class="mono">1.0852</span> → Spread = 1.0852 - 1.0850 = <span class="mono">0.0002</span>.<br>
+Agar aap abhi khareedo aur turant becho, to aap 1.0852 par khareedoge aur 1.0850 par bechoge: price hile bina hi thoda minus.
+Isiliye trade khulte hi screen par thoda minus dikhta hai. (Is 0.0002 ko "2 pip" kehte hain: pip Lesson 3 mein detail mein.)</div>
+<h3>Spread kab badhta hai?</h3>
+<ul>
+ <li>Badi news ke samay (jaise interest rate faisla, CPI, NFP)</li>
+ <li>Raat ke shaant ghanton mein, jab bade markets band hote hain</li>
+ <li>Jab market mein khareedne-bechne wale kam hon (kam liquidity), jaise exotic pairs mein</li>
+</ul>
+
+<h2 style="break-before:page"><b>5. Pair ke 3 parivaar</b></h2>
+<h3>A) Major pairs (7): har pair mein US Dollar</h3>
+<table>
+ <tr><th>#</th><th>Pair</th><th>Nickname</th><th>Khaas baat</th></tr>
+ <tr><td>1</td><td class="mono">EUR/USD</td><td>Fiber</td><td>Duniya ka sabse zyada trade hone wala pair</td></tr>
+ <tr><td>2</td><td class="mono">GBP/USD</td><td>Cable</td><td>1800s mein London-New York ke beech price samudri telegraph cable se jaati thi</td></tr>
+ <tr><td>3</td><td class="mono">USD/JPY</td><td>-</td><td>Asia session mein active; Yen = safe haven</td></tr>
+ <tr><td>4</td><td class="mono">USD/CHF</td><td>Swissie</td><td>Swiss Franc bhi safe haven maana jaata hai</td></tr>
+ <tr><td>5</td><td class="mono">AUD/USD</td><td>Aussie</td><td>Commodity currency: loha (iron ore), koyla</td></tr>
+ <tr><td>6</td><td class="mono">USD/CAD</td><td>Loonie</td><td>Commodity currency: crude oil; 1 dollar ke sikke par "loon" pakshi</td></tr>
+ <tr><td>7</td><td class="mono">NZD/USD</td><td>Kiwi</td><td>Commodity currency: doodh aur dairy</td></tr>
+</table>
+<div class="box g"><div class="t">Majors ki khaasiyat</div>
+Sabse zyada liquidity (har pal khareedar aur bechne wale), aamtaur par sabse kam spread, aur in par news aur data sabse zyada milta hai.</div>
+<div class="box y"><div class="t">Yaad rakhne wali baat</div>
+<b>Safe haven:</b> JPY, CHF (darr ke maahaul mein log aksar inki taraf jaate hain).<br>
+<b>Commodity currency:</b> AUD, CAD, NZD (in deshon ke export, jaise metals, oil, dairy, ka asar dikhta hai).<br>
+Ye rishte aksar dikhte hain par hamesha sach nahi hote: inhe "rule" nahi, "aadat" samjho.</div>
+
+<h3>B) Minor / Cross pairs: US Dollar nahi</h3>
+<p>Do badi currencies aapas mein seedhe: <span class="mono">EUR/GBP, EUR/JPY, GBP/JPY, AUD/JPY, EUR/CHF, GBP/CHF, EUR/AUD, AUD/NZD</span>.</p>
+<p><b>Naam "cross" kyun?</b> Pehle do currencies ki adla-badli aksar dollar se hokar hoti thi. Dollar ko beech se hatakar seedha rate
+banaya gaya, to use cross rate kaha gaya.</p>
+<div class="box"><div class="t">Cross rate ka ganit</div>
+EUR/JPY = EUR/USD × USD/JPY<br>
+= 1.085 × 155 = <b>168.175 ≈ 168.18</b><br>
+<span style="font-size:9.5pt">Logic: 1 Euro = 1.085 Dollar, aur 1 Dollar = 155 Yen, to 1 Euro = 1.085 × 155 Yen.</span></div>
+<ul>
+ <li>Spread aamtaur par majors se thoda zyada</li>
+ <li>Do deshon ki news ka asar padta hai</li>
+ <li>Kuch pairs bahut tez chalte hain: GBP/JPY ko kuch traders "The Beast" kehte hain. Tez move = tez nuksaan bhi ho sakta hai.</li>
+</ul>
+
+<h3>C) Exotic pairs: badi currency + emerging economy ki currency</h3>
+<p>Jaise <span class="mono">USD/TRY</span> (Turkish Lira), <span class="mono">USD/ZAR</span> (South African Rand), <span class="mono">USD/MXN</span>
+(Mexican Peso), <span class="mono">USD/THB</span> (Thai Baht), <span class="mono">EUR/TRY</span>, <span class="mono">USD/SGD</span>,
+<span class="mono">USD/HKD</span>. International market mein <span class="mono">USD/INR</span> bhi emerging currency wala pair gina jaata hai.</p>
+<div class="box r"><div class="t">Exotic = high risk</div>
+<ul style="margin:0">
+ <li>Liquidity kam, isliye spread majors se kai guna zyada ho sakta hai</li>
+ <li>Achanak bade jhatke: <b>August 2018</b> mein Turkey ke aarthik sankat mein Turkish Lira <b>ek hi din</b> mein dollar ke muqable 14% se zyada gira tha</li>
+ <li>Rajneeti aur sarkari faislon ka tez asar</li>
+ <li>Position raat bhar rakhne ka charge (swap) zyada ho sakta hai</li>
+ <li>Jaankari kam milti hai, isliye surprise zyada</li>
+</ul></div>
+
+<h3>Teeno parivaar: ek nazar mein</h3>
+<table>
+ <tr><th></th><th>Major</th><th>Minor / Cross</th><th>Exotic</th></tr>
+ <tr><td><b>USD?</b></td><td>Haan, hamesha</td><td>Nahi</td><td>Aksar haan</td></tr>
+ <tr><td><b>Liquidity</b></td><td>Sabse zyada</td><td>Achhi</td><td>Kam</td></tr>
+ <tr><td><b>Spread</b></td><td>Sabse kam</td><td>Thoda zyada</td><td>Bahut zyada</td></tr>
+ <tr><td><b>Move</b></td><td>Zyadatar smooth</td><td>Kuch pairs tez</td><td>Achanak jhatke</td></tr>
+ <tr><td><b>Example</b></td><td class="mono">EUR/USD</td><td class="mono">EUR/JPY</td><td class="mono">USD/TRY</td></tr>
+</table>
+
+<div class="box y"><div class="t">India walon ke liye zaroori</div>
+India mein rehne wale log sirf <b>recognised Indian exchanges (NSE, BSE)</b> par, <b>RBI ke tay kiye hue currency pairs</b> mein hi trade
+kar sakte hain (jaise USD/INR, EUR/INR, GBP/INR, JPY/INR aur kuch cross pairs). Videshi forex apps/websites par trading allowed nahi hai.
+Koi bhi platform use karne se pehle RBI ki website par <b>Alert List</b> check karo. (Detail: Lesson 1)</div>
+
+<h2><b>6. Beginners ki 5 badi galtiyan</b></h2>
+<ol>
+ <li><b>Pair ulta padhna.</b> USD/JPY upar gaya to sochna ki Yen mazboot hua. Golden rule: price upar = base mazboot, quote kamzor.</li>
+ <li><b>Ek saath 10-15 pairs.</b> Seekhne ke samay 1-2 major pairs ko dhyan se samajhna zyada kaam ka hai.</li>
+ <li><b>"Tez chalta hai" isliye exotic.</b> Tez move ke saath bada spread aur bada risk aata hai.</li>
+ <li><b>Spread ignore karna.</b> Har trade spread jitne minus se shuru hota hai; baar-baar trade karne se kharcha badhta jaata hai.</li>
+ <li><b>Ek jaise chalne wale pairs mein ek saath trade.</b> Jaise EUR/USD aur GBP/USD aksar saath chalte hain: anjaane mein risk double. Ise currency correlation kehte hain (aage ke lesson mein).</li>
+</ol>
+
+<h2><b>7. Practice quiz</b></h2>
+<ol>
+ <li>USD/JPY 150 se 152 ho gaya. Yen mazboot hua ya kamzor?</li>
+ <li>EUR/USD 1.0850 se 1.0800 ho gaya. Euro aur Dollar mein kaun mazboot hua?</li>
+ <li>GBP/USD: Bid 1.2700, Ask 1.2703. Buy kis price par hoga, sell kis price par, aur spread kitna hai?</li>
+ <li>AUD/USD = 0.6600 aur USD/JPY = 150. AUD/JPY ka cross rate kitna hoga?</li>
+ <li>USD/INR = 88 ho to INR/USD kitna hoga?</li>
+ <li>Parivaar batao: EUR/GBP, USD/ZAR, USD/CAD.</li>
+</ol>
+<div class="box ans"><div class="t">Jawab</div>
+1. Yen <b>kamzor</b> (1 dollar ke liye ab zyada yen; base mazboot, quote kamzor).<br>
+2. Price neeche gayi, to base (Euro) kamzor aur quote (<b>Dollar mazboot</b>).<br>
+3. Buy <b>1.2703</b> (ask), sell <b>1.2700</b> (bid), spread <b>0.0003</b>.<br>
+4. 0.66 × 150 = <b>99.00</b>.<br>
+5. 1 ÷ 88 ≈ <b>0.0114</b>.<br>
+6. EUR/GBP = <b>minor</b>, USD/ZAR = <b>exotic</b>, USD/CAD = <b>major</b>.</div>
+
+<h2><b>8. Recap: poori baat 5 points mein</b></h2>
+<ol>
+ <li>Base currency hamesha 1; price = 1 base ke liye kitni quote currency.</li>
+ <li>Price upar = base mazboot, quote kamzor (aur ulta).</li>
+ <li>Ask par buy, bid par sell; dono ka fark = spread = pehla kharcha.</li>
+ <li>3 parivaar: Major (USD ke saath), Minor/Cross (bina USD), Exotic (emerging currency).</li>
+ <li>Exotic = kam liquidity, bada spread, bada risk.</li>
+</ol>
+<h3>Shabdkosh (glossary)</h3>
+<table>
+ <tr><th>Shabd</th><th>Matlab</th></tr>
+ <tr><td>Base currency</td><td>Pair ki pehli currency; uski matra hamesha 1</td></tr>
+ <tr><td>Quote currency</td><td>Pair ki doosri currency; price isi mein likhi jaati hai</td></tr>
+ <tr><td>Long / Short</td><td>Buy / Sell position</td></tr>
+ <tr><td>Bid / Ask</td><td>Bechne ki price / khareedne ki price</td></tr>
+ <tr><td>Spread</td><td>Ask - Bid; trade ka pehla kharcha</td></tr>
+ <tr><td>Liquidity</td><td>Market mein kitne khareedar aur bechne wale maujood hain</td></tr>
+ <tr><td>Cross rate</td><td>Bina USD wala seedha rate, do pairs se nikala gaya</td></tr>
+ <tr><td>Safe haven</td><td>Darr ke samay jis currency ki taraf log aksar jaate hain (JPY, CHF)</td></tr>
+ <tr><td>Commodity currency</td><td>Jis par desh ke export (metals, oil, dairy) ka asar dikhta hai (AUD, CAD, NZD)</td></tr>
+</table>
+<div class="box"><div class="t">Agla lesson: Lesson 3, Pip, Lot aur Spread</div>
+Forex mein fayda aur nuksaan asal mein gina kaise jaata hai: pip kya hai, lot size kya hai, aur spread ka asli kharcha.</div>
+
+<div class="foot">
+<b>Disclaimer:</b> Ye notes sirf shaikshik (educational) hain. Ye financial advice nahi hai. Forex/CFD trading mein bahut zyada risk hai,
+aapka paisa doob sakta hai. Koi buy/sell signal ya profit ka vaada nahi. India mein sirf RBI ke niyamon ke andar, recognised exchanges
+(NSE/BSE) par allowed currency pairs mein hi trade karein. Is lesson ki prices sirf examples hain.<br>
+Source: BIS Triennial Survey (FX turnover), ISO 4217 currency codes, RBI/FEMA rules.<br>
+Video ke visuals aur voice AI se banaye gaye hain. © Trade With Captain Pravin · Forex Masterclass Hindi | Zero se Pro
+</div>
+</body></html>
