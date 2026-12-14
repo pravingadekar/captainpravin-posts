@@ -1,0 +1,26 @@
+[
+  {
+    "ist": "2026-12-14T19:00:00+05:30",
+    "currency": "CAD",
+    "title": "CPI m/m",
+    "impact": "High",
+    "forecast": "-0.4%",
+    "previous": "0.2%"
+  },
+  {
+    "ist": "2026-12-14T19:00:00+05:30",
+    "currency": "CAD",
+    "title": "Median CPI y/y",
+    "impact": "High",
+    "forecast": "2.1%",
+    "previous": "2.0%"
+  },
+  {
+    "ist": "2026-12-14T19:00:00+05:30",
+    "currency": "CAD",
+    "title": "Trimmed CPI y/y",
+    "impact": "High",
+    "forecast": "1.9%",
+    "previous": "1.8%"
+  }
+]
