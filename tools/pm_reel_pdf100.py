@@ -120,33 +120,33 @@ CSS = r"""
 @font-face{font-family:P;src:url("FONTDIR/Poppins-SemiBold.ttf");font-weight:600}
 @font-face{font-family:P;src:url("FONTDIR/Poppins-Medium.ttf");font-weight:500}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0d0c}
-#st{position:absolute;inset:0;overflow:hidden;font-family:P,'Nirmala UI',sans-serif;color:#fff;
- background:radial-gradient(ellipse 900px 1200px at 50% 45%,#141a17 0%,#0b0d0c 70%)}
-#grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 2px,transparent 2px),
- linear-gradient(90deg,#ffffff08 2px,transparent 2px);background-size:120px 120px;background-position:0 0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f3faf5}
+#st{position:absolute;inset:0;overflow:hidden;font-family:P,'Nirmala UI',sans-serif;color:#14201a;
+ background:radial-gradient(ellipse 1000px 1300px at 50% 42%,#ffffff 0%,#eef9f2 55%,#dcf1e5 100%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(#16a35a14 2px,transparent 2px),
+ linear-gradient(90deg,#16a35a14 2px,transparent 2px);background-size:120px 120px;background-position:0 0}
 .a{position:absolute;will-change:transform,opacity}
 .c{left:0;width:1080px;text-align:center}
-#brand{top:150px;font:600 30px P;letter-spacing:8px;color:#8b948f}
-#foot{top:1845px;font:500 27px P;color:#7c8580}
-#cb{background:#1fd17a;overflow:hidden}
+#brand{top:150px;font:600 30px P;letter-spacing:8px;color:#5f6f66}
+#foot{top:1845px;font:500 27px P;color:#6b7a72}
+#cb{background:#16a35a;overflow:hidden;box-shadow:0 18px 40px #0f3a2430}
 #cb img{position:absolute;inset:0;width:100%;height:100%}
-#cw{background:#1fd17a;width:10px}
-.dot{width:58px;height:58px;border-radius:8px;background:#1fd17a;left:0;top:0;opacity:0}
+#cw{background:#16a35a;width:10px}
+.dot{width:58px;height:58px;border-radius:8px;background:#16a35a;left:0;top:0;opacity:0}
 .big{font-weight:800;line-height:1;letter-spacing:-2px}
-.tag{font:600 34px P;letter-spacing:6px;color:#8b948f}
-.card{left:160px;height:150px;width:0;background:#151a18;border:2px solid #26302b;border-radius:22px;overflow:hidden;
+.tag{font:600 34px P;letter-spacing:6px;color:#5f6f66}
+.card{left:160px;height:150px;width:0;background:#ffffff;border:2px solid #d3e6da;border-radius:22px;overflow:hidden;box-shadow:0 14px 34px #0f3a2418;
  white-space:nowrap}
 .card i{position:absolute;left:0;top:0;bottom:0;width:22px}
 .card b{position:absolute;left:62px;top:24px;font:800 64px P;letter-spacing:-1px}
-.card s{position:absolute;left:64px;top:96px;font:500 32px P;color:#9aa39e;text-decoration:none}
+.card s{position:absolute;left:64px;top:96px;font:500 32px P;color:#5f6f66;text-decoration:none}
 .card em{position:absolute;right:34px;top:38px;font:800 60px P;font-style:normal}
 #fan{left:0;top:0;width:1080px;height:1920px;perspective:1700px}
 .pg{left:330px;top:600px;width:420px;height:747px;border-radius:16px;overflow:hidden;
- box-shadow:0 30px 70px #000a;background:#f5efe2}
+ box-shadow:0 24px 50px #0f3a2440;background:#f5efe2}
 .pg img{width:100%;height:100%;display:block}
-#pdfg{left:0;top:0;width:1080px;height:1920px}
-#pdf{left:300px;top:610px;width:480px;height:640px;background:#f6f3ec;border-radius:18px;
+#pdfg{left:0;top:0;width:1080px;height:1920px;filter:drop-shadow(0 22px 34px #0f3a2440)}
+#pdf{left:300px;top:610px;width:480px;height:640px;background:#ffffff;border-radius:18px;
  clip-path:polygon(0 0,78% 0,100% 16%,100% 100%,0 100%)}
 #pdf .fold{position:absolute;right:0;top:0;width:22%;height:16%;background:#d9d2c3;border-bottom-left-radius:18px}
 #pdf .band{position:absolute;left:0;top:150px;height:120px;background:#e23b3b;color:#fff;font:800 92px P;
@@ -154,29 +154,29 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0d0c}
 #pdf .t1{position:absolute;left:40px;top:320px;font:800 64px P;color:#121514;letter-spacing:-1px}
 #pdf .t2{position:absolute;left:40px;top:404px;font:700 34px P;color:#3b423e;line-height:1.3}
 #pdf .t3{position:absolute;left:40px;top:540px;font:600 30px P;color:#1b9e5e}
-#free{left:600px;top:1080px;padding:6px 34px;border:10px solid #ffd23f;color:#ffd23f;font:800 120px P;
- border-radius:20px;background:#0b0d0ccc;letter-spacing:4px}
-#pan{left:80px;top:700px;width:920px;height:680px;background:#121615;border:2px solid #26302b;border-radius:40px;
+#free{left:600px;top:1080px;padding:6px 34px;border:10px solid #f08c00;color:#f08c00;font:800 120px P;
+ border-radius:20px;background:#ffffffee;letter-spacing:4px}
+#pan{left:80px;top:700px;width:920px;height:680px;background:#ffffff;border:2px solid #d3e6da;border-radius:40px;box-shadow:0 24px 60px #0f3a2425;
  overflow:hidden;transform-origin:50% 50%}
 #pan .hd{position:absolute;left:44px;top:34px;font:700 40px P}
-#pan .hd span{color:#8b948f;font-weight:500;margin-left:14px}
+#pan .hd span{color:#6b7a72;font-weight:500;margin-left:14px}
 .row{position:absolute;left:30px;width:860px;border-radius:24px;padding:22px 24px 22px 130px}
 .av{position:absolute;left:26px;top:24px;width:80px;height:80px;border-radius:50%;font:800 34px P;
  line-height:80px;text-align:center}
 .row .nm{font:700 32px P}
-.row .nm span{font:600 24px P;color:#ffd23f;margin-left:12px;border:2px solid #ffd23f;border-radius:10px;
+.row .nm span{font:600 24px P;color:#f08c00;margin-left:12px;border:2px solid #f08c00;border-radius:10px;
  padding:2px 10px;vertical-align:4px}
-.row .tx{font:500 34px P;color:#d6ddd9;margin-top:6px;line-height:1.3}
+.row .tx{font:500 34px P;color:#33413a;margin-top:6px;line-height:1.3}
 #r1{top:110px;border:4px solid transparent}
 #r2{top:330px}
-#inp{position:absolute;left:30px;top:560px;width:740px;height:90px;border-radius:45px;background:#1d2421;
- font:700 44px P;line-height:90px;padding-left:40px;color:#fff}
-#inp i{display:inline-block;width:4px;height:50px;background:#1fd17a;vertical-align:-8px;margin-left:4px}
-#snd{position:absolute;left:790px;top:560px;width:100px;height:90px;border-radius:45px;background:#2a332f;
- font:800 50px P;line-height:90px;text-align:center;color:#0b0d0c}
-#lk{left:0;top:736px;width:960px;text-align:right;font:800 40px P;color:#ffd23f}
-#ln{left:80px;top:1036px;width:920px;height:8px;background:#ffd23f;border-radius:4px}
-#cap{top:1440px;font:700 64px 'Nirmala UI',P;text-shadow:0 4px 18px #000,0 0 4px #000}
+#inp{position:absolute;left:30px;top:560px;width:740px;height:90px;border-radius:45px;background:#eef3f0;
+ font:700 44px P;line-height:90px;padding-left:40px;color:#14201a}
+#inp i{display:inline-block;width:4px;height:50px;background:#16a35a;vertical-align:-8px;margin-left:4px}
+#snd{position:absolute;left:790px;top:560px;width:100px;height:90px;border-radius:45px;background:#d5ddd8;
+ font:800 50px P;line-height:90px;text-align:center;color:#ffffff}
+#lk{left:0;top:736px;width:960px;text-align:right;font:800 40px P;color:#f08c00}
+#ln{left:80px;top:1036px;width:920px;height:8px;background:#f08c00;border-radius:4px}
+#cap{top:1440px;font:700 64px 'Nirmala UI',P;text-shadow:0 0 6px #fff,0 0 16px #fff,0 0 3px #fff}
 #cap span{margin:0 8px}
 """
 
@@ -187,27 +187,27 @@ BODY = """
 <div id="cw" class="a"></div><div id="cb" class="a"><img id="pgimg" src="assets/p_day001.jpg"></div>
 <div id="h1" class="a c big" style="top:330px;font-size:170px">MEHENGA</div>
 <div id="h2" class="a c big" style="top:500px;font-size:170px">COURSE?</div>
-<div id="strike" class="a" style="left:90px;top:575px;height:26px;width:0;background:#ff4d4d;border-radius:13px"></div>
-<div id="ruko" class="a c big" style="top:1150px;font-size:210px;color:#ffd23f">RUKO!</div>
+<div id="strike" class="a" style="left:90px;top:575px;height:26px;width:0;background:#e03131;border-radius:13px"></div>
+<div id="ruko" class="a c big" style="top:1150px;font-size:210px;color:#f08c00">RUKO!</div>
 <!-- scene 2 -->
-<div id="day" class="a c big" style="top:290px;font-size:140px"><span style="color:#ffd23f">DAY</span> <span id="dayn">1</span></div>
+<div id="day" class="a c big" style="top:290px;font-size:140px"><span style="color:#f08c00">DAY</span> <span id="dayn">1</span></div>
 <div id="dtag" class="a c tag" style="top:235px">ROZ EK LESSON</div>
 %%DOTS%%
 <!-- scene 3 -->
 <div id="ptag" class="a c tag" style="top:250px">CANDLESTICK + CHART PATTERNS</div>
-<div id="pw0" class="a c big" style="top:330px;font-size:150px;color:#1fd17a">HAMMER</div>
+<div id="pw0" class="a c big" style="top:330px;font-size:150px;color:#16a35a">HAMMER</div>
 <div id="pw1" class="a c big" style="top:330px;font-size:150px">DOJI</div>
-<div id="pw2" class="a c big" style="top:330px;font-size:150px;color:#1fd17a">ENGULFING</div>
+<div id="pw2" class="a c big" style="top:330px;font-size:150px;color:#16a35a">ENGULFING</div>
 <div id="pw3" class="a c big" style="top:300px;font-size:118px">HEAD &amp;<br>SHOULDERS</div>
-<div id="pw4" class="a c big" style="top:330px;font-size:150px;color:#ffd23f">TRIANGLE</div>
+<div id="pw4" class="a c big" style="top:330px;font-size:150px;color:#f08c00">TRIANGLE</div>
 <!-- scene 4 -->
-<div id="rm" class="a c big" style="top:470px;font-size:96px;color:#ffd23f">RISK MANAGEMENT</div>
-<div id="k0" class="a card" style="top:685px"><i style="background:#ff4d4d"></i><b>STOP-LOSS</b><s>har trade mein, pehle se</s><em style="color:#ff4d4d">SL</em></div>
-<div id="k1" class="a card" style="top:885px"><i style="background:#ffd23f"></i><b>LOT SIZE</b><s>1% risk rule</s><em style="color:#ffd23f">1%</em></div>
-<div id="k2" class="a card" style="top:1085px"><i style="background:#1fd17a"></i><b>RISK : REWARD</b><s>kam risk, zyada reward</s><em style="color:#1fd17a">1:2</em></div>
+<div id="rm" class="a c big" style="top:470px;font-size:96px;color:#f08c00">RISK MANAGEMENT</div>
+<div id="k0" class="a card" style="top:685px"><i style="background:#e03131"></i><b>STOP-LOSS</b><s>har trade mein, pehle se</s><em style="color:#e03131">SL</em></div>
+<div id="k1" class="a card" style="top:885px"><i style="background:#f08c00"></i><b>LOT SIZE</b><s>1% risk rule</s><em style="color:#f08c00">1%</em></div>
+<div id="k2" class="a card" style="top:1085px"><i style="background:#16a35a"></i><b>RISK : REWARD</b><s>kam risk, zyada reward</s><em style="color:#16a35a">1:2</em></div>
 <!-- scene 5 -->
 <div id="fan" class="a">%%PAGES%%</div>
-<div id="cnt" class="a c big" style="top:250px;font-size:200px;color:#ffd23f;white-space:nowrap"><span id="cntn">0</span><span style="font-size:80px;color:#fff;letter-spacing:4px"> PAGES</span></div>
+<div id="cnt" class="a c big" style="top:250px;font-size:200px;color:#f08c00;white-space:nowrap"><span id="cntn">0</span><span style="font-size:80px;color:#14201a;letter-spacing:4px"> PAGES</span></div>
 <div id="pdfg" class="a">
  <div id="pdf" class="a"><div class="fold"></div><div class="band" style="width:100%">PDF</div>
   <div class="t1">100 DIN</div><div class="t2">Candlestick + Chart<br>Pattern Notebook</div><div class="t3">500 PAGES &middot; HINDI</div></div>
@@ -215,23 +215,23 @@ BODY = """
 </div>
 <!-- scene 6 -->
 <div id="pan" class="a"><div class="hd">Comments<span>&middot; Reel</span></div>
- <div id="r1" class="row"><div class="av" style="background:#1fd17a;color:#0b0d0c">CP</div>
+ <div id="r1" class="row"><div class="av" style="background:#16a35a;color:#fff">CP</div>
   <div class="nm">tradewithcaptainpravin<span>PINNED</span></div><div class="tx">FREE PDF: 100 Days Candlestick Notebook<br>&#128073; link yahin hai</div></div>
- <div id="r2" class="row"><div class="av" style="background:#3a4440">AAP</div>
-  <div class="nm">aap</div><div class="tx" style="font-weight:800;font-size:44px;color:#fff">PDF <span style="color:#1fd17a">&#10004;</span></div></div>
+ <div id="r2" class="row"><div class="av" style="background:#c9d6ce">AAP</div>
+  <div class="nm">aap</div><div class="tx" style="font-weight:800;font-size:44px;color:#14201a">PDF <span style="color:#16a35a">&#10004;</span></div></div>
  <div id="inp"><span id="typ"></span><i id="cur"></i></div><div id="snd">&#10148;</div>
 </div>
 <div id="lk" class="a c">&#9759; LINK YAHAN HAI</div>
 <!-- scene 7 -->
 <div id="ln" class="a"></div>
 <div id="w1" class="a c big" style="top:760px;font-size:110px">KOI PATTERN</div>
-<div id="w2" class="a c big" style="top:885px;font-size:110px"><span style="color:#ff4d4d">100%</span> NAHI</div>
-<div id="w3" class="a c big" style="top:1100px;font-size:120px;color:#1fd17a">STOP-LOSS</div>
+<div id="w2" class="a c big" style="top:885px;font-size:110px"><span style="color:#e03131">100%</span> NAHI</div>
+<div id="w3" class="a c big" style="top:1100px;font-size:120px;color:#16a35a">STOP-LOSS</div>
 <div id="w4" class="a c big" style="top:1235px;font-size:80px">HAMESHA LAGAO</div>
 <div id="e1" class="a c big" style="top:640px;font-size:84px;letter-spacing:6px">TRADE WITH</div>
-<div id="e2" class="a c big" style="top:745px;font-size:108px;color:#ffd23f">CAPTAIN PRAVIN</div>
-<div id="e3" class="a c" style="top:950px"><span style="font:800 54px P;color:#0b0d0c;background:#1fd17a;padding:14px 34px;border-radius:18px">FREE PDF: PEHLA COMMENT</span></div>
-<div id="e4" class="a c" style="top:1090px;font:600 40px P;color:#9aa39e">Follow karo &middot; roz naya lesson</div>
+<div id="e2" class="a c big" style="top:745px;font-size:108px;color:#f08c00">CAPTAIN PRAVIN</div>
+<div id="e3" class="a c" style="top:950px"><span style="font:800 54px P;color:#ffffff;background:#16a35a;padding:14px 34px;border-radius:18px">FREE PDF: PEHLA COMMENT</span></div>
+<div id="e4" class="a c" style="top:1090px;font:600 40px P;color:#5f6f66">Follow karo &middot; roz naya lesson</div>
 <div id="cap" class="a c"></div>
 <div id="foot" class="a c">Sirf education &middot; Financial advice nahi &middot; AI voice &middot; Koi pattern 100% nahi</div>
 </div>
@@ -252,7 +252,7 @@ const S = (id, o) => { const s = $(id).style; for (const k in o) s[k] = o[k]; };
 const vis = (id, on) => { $(id).style.visibility = on ? 'visible' : 'hidden'; };
 const mix = (c1, c2, m) => { const h = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
   const a = h(c1), b = h(c2); return 'rgb(' + a.map((v, i) => Math.round(lerp(v, b[i], m))).join(',') + ')'; };
-const G = '#1fd17a', R = '#ff4d4d', Y = '#ffd23f', WH = '#ffffff', PAPER = '#f5efe2';
+const G = '#16a35a', R = '#e03131', Y = '#f08c00', WH = '#14201a', PAPER = '#f5efe2';
 
 // slam-in / slide-out for a kinetic word
 function word(id, t, a, b, dy = 70) {
@@ -383,18 +383,18 @@ function seek(t) {
   const pin = eo(P(t, A6 - .15, .5)), pcol = eio(P(t, A7 - .12, .35));
   if (t > A6 - .15 && pcol < 1) { vis('pan', true);
     S('pan', {transform: `translateY(${(1 - pin) * 1300}px) scaleY(${lerp(1, .012, pcol)})`,
-              background: pcol > 0 ? mix('#121615', Y, pcol) : '#121615'});
+              background: pcol > 0 ? mix('#ffffff', Y, pcol) : '#ffffff'});
   } else vis('pan', false);
   const ty = wa(6, 'लिखो') + .05, nt = t < ty ? 0 : Math.min(3, 1 + Math.floor((t - ty) / .17));
   const sent = ty + .75;
   $('typ').textContent = t < sent ? 'PDF'.slice(0, nt) : '';
   $('cur').style.opacity = (Math.floor(t * 2.5) % 2 == 0) ? 1 : 0;
   const sf = P(t, sent - .1, .3);
-  S('snd', {background: nt == 3 && t < sent + .5 ? G : '#2a332f', transform: `scale(${1 - .12 * Math.sin(Math.PI * sf)})`});
+  S('snd', {background: nt == 3 && t < sent + .5 ? G : '#d5ddd8', transform: `scale(${1 - .12 * Math.sin(Math.PI * sf)})`});
   const r2 = eo(P(t, sent, .35));
   S('r2', {opacity: r2, transform: `translateY(${(1 - r2) * 40}px)`});
   const lk = wa(6, 'लिंक') - .05;
-  S('r1', {borderColor: t > lk ? Y : 'transparent', background: t > lk ? '#ffd23f14' : 'transparent'});
+  S('r1', {borderColor: t > lk ? Y : 'transparent', background: t > lk ? '#f08c0018' : 'transparent'});
   word('lk', t, lk, A7 - .15, 20);
 
   // ---------------- scene 7: warning line + end title
