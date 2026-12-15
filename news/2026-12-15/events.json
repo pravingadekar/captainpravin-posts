@@ -1,0 +1,26 @@
+[
+  {
+    "ist": "2026-12-15T12:30:00+05:30",
+    "currency": "GBP",
+    "title": "Unemployment Rate",
+    "impact": "High",
+    "forecast": "4.6%",
+    "previous": "4.6%"
+  },
+  {
+    "ist": "2026-12-15T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Core PPI m/m",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+  },
+  {
+    "ist": "2026-12-15T19:00:00+05:30",
+    "currency": "USD",
+    "title": "PPI m/m",
+    "impact": "High",
+    "forecast": "-0.1%",
+    "previous": "0.3%"
+  }
+]
