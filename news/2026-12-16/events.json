@@ -1,0 +1,50 @@
+[
+  {
+    "ist": "2026-12-16T12:30:00+05:30",
+    "currency": "GBP",
+    "title": "CPI y/y",
+    "impact": "High",
+    "forecast": "3.7%",
+    "previous": "3.6%"
+  },
+  {
+    "ist": "2026-12-16T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Core Retail Sales m/m",
+    "impact": "High",
+    "forecast": "-0.1%",
+    "previous": "0.6%"
+  },
+  {
+    "ist": "2026-12-16T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Retail Sales m/m",
+    "impact": "High",
+    "forecast": "0.0%",
+    "previous": "0.2%"
+  },
+  {
+    "ist": "2026-12-17T03:15:00+05:30",
+    "currency": "NZD",
+    "title": "GDP q/q",
+    "impact": "High",
+    "forecast": "0.5%",
+    "previous": "0.2%"
+  },
+  {
+    "ist": "2026-12-17T06:00:00+05:30",
+    "currency": "AUD",
+    "title": "Employment Change",
+    "impact": "High",
+    "forecast": "23.0K",
+    "previous": "-43.5K"
+  },
+  {
+    "ist": "2026-12-17T06:00:00+05:30",
+    "currency": "AUD",
+    "title": "Unemployment Rate",
+    "impact": "High",
+    "forecast": "4.9%",
+    "previous": "4.9%"
+  }
+]
