@@ -1,0 +1,50 @@
+[
+  {
+    "ist": "2026-12-17T17:30:00+05:30",
+    "currency": "GBP",
+    "title": "Monetary Policy Summary",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "ist": "2026-12-17T17:30:00+05:30",
+    "currency": "GBP",
+    "title": "MPC Official Bank Rate Votes",
+    "impact": "High",
+    "forecast": "5-0-4",
+    "previous": "9-0-0"
+  },
+  {
+    "ist": "2026-12-17T17:30:00+05:30",
+    "currency": "GBP",
+    "title": "Official Bank Rate",
+    "impact": "High",
+    "forecast": "4.25%",
+    "previous": "4.00%"
+  },
+  {
+    "ist": "2026-12-17T18:45:00+05:30",
+    "currency": "EUR",
+    "title": "Main Refinancing Rate",
+    "impact": "High",
+    "forecast": "2.90%",
+    "previous": "2.65%"
+  },
+  {
+    "ist": "2026-12-17T18:45:00+05:30",
+    "currency": "EUR",
+    "title": "Monetary Policy Statement",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "ist": "2026-12-17T19:15:00+05:30",
+    "currency": "EUR",
+    "title": "ECB Press Conference",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  }
+]
