@@ -34,7 +34,7 @@ Pick the first unchecked topic, then tick it with the post date. Add new topics 
 - [x] Trailing stop loss (2026-11-30)
 - [x] Winning streak ke baad overconfidence (2026-12-01)
 - [x] Loss ke baad trading rukne ka rule (daily loss limit) (2026-12-19)
-- [ ] Break-even stop loss: kab aur kyun
+- [x] Break-even stop loss: kab aur kyun (2026-12-20)
 - [ ] Lot size calculator se risk check
 - [ ] FOMO trading se kaise bachein
 - [ ] Pre-trade checklist banao
