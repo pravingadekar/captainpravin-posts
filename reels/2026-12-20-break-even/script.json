@@ -1,0 +1,13 @@
+{
+  "topic": "Break-even stop loss: kab aur kyun. Concept: pahad chadhne wala (price = climber, SL = rassi). Math: risk $10, +$10 profit = 1R, SL entry par = lagbhag $0 (spread/commission/slippage alag). Bahut jaldi ($2 par) = normal jhatke mein bahar.",
+  "sarvam": {"speaker": "ratan", "model": "bulbul:v3", "pace": 1.25, "temperature": 0.9},
+  "chapters": [
+    {"id": "c1", "text": "ट्रेड प्रॉफिट में था, फिर भी लॉस में बंद हुआ?"},
+    {"id": "c2", "text": "प्राइस ऊपर गया, पर स्टॉप लॉस नीचे ही रह गया। प्राइस पलटा, और दस डॉलर साफ़!"},
+    {"id": "c3", "text": "पहाड़ चढ़ने वाले को देखो। वो ऊपर जाते ही, रस्सी भी ऊपर बाँधता है।"},
+    {"id": "c4", "text": "ट्रेड में भी यही। रिस्क दस डॉलर था, और प्रॉफिट दस डॉलर हुआ, तो स्टॉप लॉस एंट्री पर। यही है ब्रेक ईवन।"},
+    {"id": "c5", "text": "अब प्राइस पलटे, तो लॉस लगभग ज़ीरो। बस स्प्रेड और कमीशन का खर्च।"},
+    {"id": "c6", "text": "पर जल्दी मत करना! दो डॉलर पर ही खिसकाया, तो छोटा झटका बाहर कर देगा, और प्राइस तुम्हारे बिना ऊपर।"},
+    {"id": "c7", "text": "तुम स्टॉप लॉस कब खिसकाते हो? कमेंट में लिखो।"}
+  ]
+}
