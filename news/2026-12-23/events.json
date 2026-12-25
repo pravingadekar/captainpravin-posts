@@ -1,0 +1,34 @@
+[
+  {
+    "ist": "2026-12-23T19:00:00+05:30",
+    "currency": "CAD",
+    "title": "GDP m/m",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "-0.3%"
+  },
+  {
+    "ist": "2026-12-23T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Core PCE Price Index m/m",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+  },
+  {
+    "ist": "2026-12-23T19:00:00+05:30",
+    "currency": "USD",
+    "title": "Final GDP q/q",
+    "impact": "High",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+  },
+  {
+    "ist": "2026-12-24T06:35:00+05:30",
+    "currency": "JPY",
+    "title": "BOJ Gov Ueda Speaks",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  }
+]
