@@ -41,5 +41,5 @@ Pick the first unchecked topic, then tick it with the post date. Add new topics 
 - [ ] Win rate vs expectancy
 - [ ] Swap aur overnight charges
 - [ ] Time stop: ट्रेड में कितनी देर रुकें
-- [ ] Journal review: haftawar samiksha
+- [x] Journal review: haftawar samiksha (2026-12-25, market band reel)
 - [ ] Scaling in vs averaging down ka risk
