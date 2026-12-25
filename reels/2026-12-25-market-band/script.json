@@ -1,0 +1,39 @@
+{
+ "topic": "25 Dec: market band hai (Christmas). Concept: dukaan ka shutter. Shutter ki pattiyan hi trading journal ki lines ban jati hain. Fact: Forex + gold 25 Dec 2026 band, Somvaar 28 Dec subah IST khulega (Sunday 27 Dec 5-6 PM New York), 1 Jan phir band. Math (example): SL 10 pip, spread 1 pip = 10%, spread 3 pip = 30%.",
+ "sarvam": {
+  "speaker": "ratan",
+  "model": "bulbul:v3",
+  "pace": 1.25,
+  "temperature": 0.9
+ },
+ "chapters": [
+  {
+   "id": "c1",
+   "text": "आज चार्ट रुका हुआ है? आपका ऐप खराब नहीं है!"
+  },
+  {
+   "id": "c2",
+   "text": "आज क्रिसमस है, इसलिए फॉरेक्स और गोल्ड, दोनों की दुकान बंद है।"
+  },
+  {
+   "id": "c3",
+   "text": "सोमवार सुबह शटर खुलेगा। पर नए साल तक, बाज़ार में भीड़ कम रहती है। और भीड़ कम, तो स्प्रेड बड़ा।"
+  },
+  {
+   "id": "c4",
+   "text": "मान लो स्टॉप लॉस दस पिप का है। स्प्रेड एक से तीन पिप हुआ, तो तीस परसेंट जगह, एंट्री लेते ही गई!"
+  },
+  {
+   "id": "c5",
+   "text": "तो आज छुट्टी में क्या करें? सिर्फ तीन काम। पहला, अपने पिछले बीस ट्रेड खोलो। दूसरा, हर लॉस के आगे एक वजह लिखो।"
+  },
+  {
+   "id": "c6",
+   "text": "तीसरा, जो वजह सबसे ज़्यादा बार आई, अगले हफ्ते सिर्फ वही सुधारो।"
+  },
+  {
+   "id": "c7",
+   "text": "आपकी सबसे बड़ी गलती कौन सी है? ए, बी, या सी, कमेंट में लिखो।"
+  }
+ ]
+}
